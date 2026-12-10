@@ -1,43 +1,103 @@
 /* ==========================================================================
-   DESIGN SYSTEM & VARIABLES
+   DESIGN SYSTEM & CSS CUSTOM PROPERTIES (Unity Editor Inspired Theme)
    ========================================================================== */
 :root {
-    /* Color Palette */
-    --bg-dark: #070b13;
-    --bg-card: rgba(13, 20, 38, 0.6);
-    --bg-card-hover: rgba(22, 33, 62, 0.8);
-    --bg-nav: rgba(7, 11, 19, 0.75);
-    
-    --primary: #00b8d4;      /* Deep Cyber Cyan */
-    --secondary: #00cc88;    /* Deep Cyber Mint */
-    --accent: #00b560;       /* Rich Green */
-    
-    --text-primary: #f1f5f9;
-    --text-secondary: #cbd5e1; /* Higher contrast slate */
-    --text-muted: #64748b;
-    --white: #ffffff;
-    
-    --border-color: rgba(255, 255, 255, 0.08);
-    --border-glow: rgba(0, 184, 212, 0.2);
-    
-    /* Gradients */
-    --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-    --gradient-glow: linear-gradient(135deg, rgba(0, 184, 212, 0.15) 0%, rgba(0, 204, 136, 0.15) 100%);
-    
-    /* Fonts */
-    --font-primary: 'Outfit', sans-serif;
-    --font-secondary: 'Inter', sans-serif;
-    
-    /* Effects */
-    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-    --shadow-glow: 0 0 15px rgba(0, 184, 212, 0.2);
-    
+    /* Unity Pure Palette: Black, White & Unity Blue */
+    --g-blue: #4E9AF1;       /* Unity Selection Blue */
+    --g-blue-dark: #2563EB;
+    --g-blue-soft: rgba(78, 154, 241, 0.14);
+
+    --g-red: #4E9AF1;
+    --g-red-dark: #2563EB;
+    --g-red-soft: rgba(78, 154, 241, 0.14);
+
+    --g-yellow: #4E9AF1;
+    --g-yellow-dark: #4E9AF1;
+    --g-yellow-soft: rgba(78, 154, 241, 0.14);
+
+    --g-green: #4E9AF1;
+    --g-green-dark: #2563EB;
+    --g-green-soft: rgba(78, 154, 241, 0.14);
+
+    /* Unity Editor Dark Surfaces (Default) */
+    --bg-page: #1C1E22;
+    --bg-surface: #23262B;
+    --bg-surface-alt: #2C3037;
+    --bg-card: #282C32;
+    --bg-nav: rgba(28, 30, 34, 0.92);
+
+    /* Typography Colors */
+    --text-primary: #ECEFF4;
+    --text-secondary: #B4BCC8;
+    --text-muted: #7F8794;
+    --text-inverse: #FFFFFF;
+
+    /* Borders & Dividers */
+    --border-subtle: #363B44;
+    --border-strong: #4A515D;
+
+    /* Typography */
+    --font-heading: 'Plus Jakarta Sans', 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+    /* Elevation & Shadows */
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.38);
+    --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.48);
+
+    /* Crisp Unity Panel Radii */
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 10px;
+    --radius-pill: 9999px;
+
     /* Transitions */
-    --transition-fast: all 0.2s ease;
-    --transition-normal: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    --transition-slow: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
-    
-    /* Custom Cursor size */
-    --cursor-size: 40px;
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 260ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 480ms cubic-bezier(0.22, 1, 0.36, 1);
+
+    /* Layout */
+    --container-max: 1160px;
+    --nav-height: 70px;
+}
+
+/* ==========================================================================
+   UNITY LIGHT THEME OVERRIDES
+   ========================================================================== */
+[data-theme="light"] {
+    --g-blue: #2563EB;
+    --g-blue-dark: #1D4ED8;
+    --g-blue-soft: rgba(37, 99, 235, 0.10);
+
+    --g-red: #2563EB;
+    --g-red-dark: #1D4ED8;
+    --g-red-soft: rgba(37, 99, 235, 0.10);
+
+    --g-yellow: #2563EB;
+    --g-yellow-dark: #1D4ED8;
+    --g-yellow-soft: rgba(37, 99, 235, 0.10);
+
+    --g-green: #2563EB;
+    --g-green-dark: #1D4ED8;
+    --g-green-soft: rgba(37, 99, 235, 0.10);
+
+    --bg-page: #F3F4F6;
+    --bg-surface: #FFFFFF;
+    --bg-surface-alt: #E5E7EB;
+    --bg-card: #FFFFFF;
+    --bg-nav: rgba(255, 255, 255, 0.92);
+
+    --text-primary: #111827;
+    --text-secondary: #4B5563;
+    --text-muted: #6B7280;
+
+    --border-subtle: #E5E7EB;
+    --border-strong: #D1D5DB;
+
+    --shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.06);
+    --shadow-sm: 0 1px 3px rgba(17, 24, 39, 0.10), 0 4px 12px rgba(17, 24, 39, 0.05);
+    --shadow-md: 0 6px 20px rgba(17, 24, 39, 0.10);
+    --shadow-lg: 0 12px 32px rgba(17, 24, 39, 0.14);
 }

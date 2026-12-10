@@ -1,688 +1,836 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nguyen Van Phat | Full Stack & Game Developer Portfolio</title>
-    <!-- SEO Meta Tags -->
+    <title>Nguyen Van Phat | Unity &amp; Full Stack Developer</title>
     <meta name="description"
-        content="Portfolio of Nguyen Van Phat, a Full Stack Web Developer and Unity Game Developer specializing in C#, Python, Next.js, and Babylon.js.">
+        content="Portfolio of Nguyen Van Phat (Phatjiro) — Full Stack Developer &amp; Unity Game Developer specializing in Next.js, Node.js, Babylon.js, Unity (C#), and AI-assisted engineering.">
     <meta name="keywords"
-        content="Unity, Game Developer, Full Stack, Next.js, Babylon.js, C#, Python, Developer, Portfolio, Nguyen Van Phat, Phatjiro">
+        content="Nguyen Van Phat, Phatjiro, Full Stack Developer, Unity Developer, Babylon.js, Next.js, Node.js, Portfolio">
     <meta name="author" content="Nguyen Van Phat">
 
-    <!-- Google Fonts: Outfit & Inter -->
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
         rel="stylesheet">
 
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <!-- Boxicons for additional icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
-    <!-- Modular Stylesheet (aggregates sub-styles) -->
+    <!-- Modular Stylesheet -->
     <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
+    <!-- 4-Color Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Scroll Progress Bar -->
-    <div class="scroll-progress" id="scroll-progress"></div>
-
-    <!-- Particles Background Canvas -->
-    <canvas id="particles-canvas"></canvas>
-
-    <!-- Header & Navigation -->
+    <!-- Navigation Bar -->
     <header class="navbar" id="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">
-                <span class="logo-icon">&lt;/&gt;</span>
-                <span class="logo-text">Phat<span class="highlight">Dev</span></span>
+        <div class="container navbar__inner">
+            <a href="#hero" class="brand" aria-label="Phatjiro Home">
+                <span class="brand__icon" aria-hidden="true">
+                    <i class="fa-brands fa-unity"></i>
+                </span>
+                <span>Phatjiro</span>
             </a>
 
-            <nav class="nav-menu" id="nav-menu">
-                <ul>
-                    <li><a href="#hero" class="nav-link active">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#journey" class="nav-link">Timeline</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
+            <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+                <ul class="nav-menu__list">
+                    <li><a href="#hero" class="nav-menu__link is-active">Home</a></li>
+                    <li><a href="#about" class="nav-menu__link">About</a></li>
+                    <li><a href="#skills" class="nav-menu__link">Skills</a></li>
+                    <li><a href="#experience" class="nav-menu__link">Experience</a></li>
+                    <li><a href="#projects" class="nav-menu__link">Projects</a></li>
+                    <li><a href="#awards" class="nav-menu__link">Awards</a></li>
+                    <li><a href="#contact" class="nav-menu__link">Contact</a></li>
                 </ul>
             </nav>
 
-            <div class="nav-toggle" id="nav-toggle">
-                <i class="fa-solid fa-bars-staggered"></i>
+            <div class="navbar__actions">
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode"
+                    title="Toggle Light/Dark theme">
+                    <i class="fa-solid fa-moon" id="theme-icon"></i>
+                </button>
+
+                <a href="cv.html" class="btn btn--primary btn--sm navbar__cv-btn">
+                    <i class="fa-regular fa-file-lines"></i>
+                    <span>View CV</span>
+                </a>
+
+                <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu"
+                    aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <div class="container hero-container">
-            <div class="hero-content">
-                <span class="greeting-badge">👋 Creating Immersive & Scalable Applications</span>
-                <h1 class="hero-title">Hi, I am <span class="gradient-text">Van Phat</span></h1>
-                <h2 class="hero-subtitle">
-                    A <span id="typewriter" class="highlight">Unity Game Developer</span>
-                </h2>
-                <p class="hero-description">
-                    Full Stack Developer and Unity Game Developer. Graduate in Software Engineering and currently
-                    pursuing a Master's in Computer Science. Specialized in building core backend architectures,
-                    multiplayer games, and immersive 3D web platforms.
-                </p>
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <span class="chip chip--blue hero__badge">
+                        <i class="fa-brands fa-unity"></i>
+                        Unity Game Developer &bull; C# / Multiplayer / Full Stack
+                    </span>
 
-                <div class="hero-actions">
-                    <a href="#projects" class="btn btn-primary">
-                        <span>Explore My Projects</span>
-                        <i class="fa-solid fa-arrow-down-long"></i>
-                    </a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                </div>
-            </div>
+                    <h1 class="hero__title">
+                        Hi, I'm <span class="hero__highlight">Nguyen Van Phat</span>
+                    </h1>
 
-            <!-- Dynamic 3D-like floating game component showcase -->
-            <div class="hero-visual">
-                <div class="visual-card">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <i class="fa-brands fa-unity visual-icon"></i>
-                            <div class="visual-badge">Full Stack & Game</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about-section section-padding scroll-reveal">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-tag">01. Biography</span>
-                <h2 class="section-title">My Journey</h2>
-                <div class="underline"></div>
-            </div>
-
-            <div class="about-grid">
-                <div class="about-img-container">
-                    <div class="about-img-frame">
-                        <div class="avatar-placeholder">
-                            <i class="fa-brands fa-unity"></i>
-                        </div>
-                        <div class="frame-border"></div>
-                    </div>
-                </div>
-
-                <div class="about-text">
-                    <h3>Full Stack Developer & Game Programmer</h3>
-                    <p>
-                        With a solid technical foundation in Object-Oriented Programming (OOP), software design
-                        patterns, and systems optimization, I work across web and game development. I hold a Bachelor's
-                        degree in <strong>Software Engineering</strong> and am currently completing my Master's degree
-                        in <strong>Computer Science</strong> at the <strong>Industrial University of Ho Chi Minh City
-                            (IUH)</strong>.
-                    </p>
-                    <p>
-                        My professional journey includes building custom ERP structures (Odoo, Python, PostgreSQL),
-                        teaching game development (Unity, multiplayer networking, VR/AR), developing 2D/3D mobile games
-                        with robust codebases (Photon Fusion, Mirror), and building interactive 3D virtual room
-                        platforms on the web using <strong>Babylon.js</strong>, <strong>Node.js</strong>, and
-                        <strong>Next.js</strong>.
+                    <p class="hero__subtitle">
+                        <span id="typewriter" class="hero__typewriter">Unity Game Developer</span>
                     </p>
 
-                    <div class="info-list-grid">
-                        <div class="info-item">
-                            <i class="fa-solid fa-graduation-cap highlight"></i>
-                            <span><strong>Education:</strong> Master of Computer Science</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fa-solid fa-envelope highlight"></i>
-                            <span><strong>Email:</strong> nguyenvanphat911@gmail.com</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fa-brands fa-youtube highlight"></i>
-                            <span><strong>YouTube:</strong> Phát Lập Trình Game</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fa-solid fa-location-dot highlight"></i>
-                            <span><strong>Location:</strong> Binh Thanh, HCMC, Vietnam</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills-section section-padding scroll-reveal">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-tag">02. Technical Expertise</span>
-                <h2 class="section-title">Skills & Technologies</h2>
-                <div class="underline"></div>
-            </div>
-
-            <div class="skills-grid">
-                <!-- Skill Card 1: Game Engines -->
-                <div class="skill-card glass">
-                    <div class="skill-icon-box">
-                        <i class="fa-solid fa-gamepad"></i>
-                    </div>
-                    <h3>Game Engines & 3D</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Unity (C#, Addressables, SO)</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress-bar" data-width="90%" style="width: 0%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Babylon.js (3D Web graphics)</span>
-                            <span>75%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress-bar" data-width="75%" style="width: 0%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Multiplayer (Fusion, PUN, Mirror)</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress-bar" data-width="80%" style="width: 0%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Skill Card 2: Languages -->
-                <div class="skill-card glass">
-                    <div class="skill-icon-box">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <h3>Languages & Frameworks</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>C# / C++</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress-bar" data-width="85%" style="width: 0%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Python (Odoo ERP)</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress-bar" data-width="80%" style="width: 0%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Next.js / Node.js / TypeScript</span>
-                            <span>75%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress-bar" data-width="75%" style="width: 0%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Skill Card 3: Databases & Tools -->
-                <div class="skill-card glass">
-                    <div class="skill-icon-box">
-                        <i class="fa-solid fa-screwdriver-wrench"></i>
-                    </div>
-                    <h3>Databases & Infrastructure</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>PostgreSQL / MySQL / Redis</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress-bar" data-width="80%" style="width: 0%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Docker / Git / CI/CD</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress-bar" data-width="80%" style="width: 0%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Unity Editor Extensions</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress-bar" data-width="85%" style="width: 0%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Quick Badges Row -->
-            <div class="badges-row">
-                <span class="tech-badge"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg"
-                        alt="unity" style="filter: brightness(0) invert(1);"> Unity</span>
-                <span class="tech-badge"><img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg"
-                        alt="csharp"> C#</span>
-                <span class="tech-badge"><img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-                        alt="python"> Python</span>
-                <span class="tech-badge"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg"
-                        alt="firebase"> Firebase</span>
-                <span class="tech-badge"><img
-                        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"
-                        alt="react"> Next.js</span>
-                <span class="tech-badge"><img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg"
-                        alt="postgresql"> PostgreSQL</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects-section section-padding scroll-reveal">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-tag">03. Portfolio</span>
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="underline"></div>
-            </div>
-
-            <!-- Category Filters -->
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="unity">Unity Games</button>
-                <button class="filter-btn" data-filter="web">Web & 3D</button>
-                <button class="filter-btn" data-filter="others">Others</button>
-            </div>
-
-            <!-- Project Grid -->
-            <div class="project-grid">
-                <!-- Project Card 1: Sherlock Holmes Hidden Objects -->
-                <div class="project-card glass" data-category="unity">
-                    <div class="project-media">
-                        <!-- Direct Video Showcase Embed -->
-                        <iframe src="https://www.youtube.com/embed/GYeIEJVtVZI" title="Sherlock Holmes Demo"
-                            frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen></iframe>
-                        <div class="project-badge">Puzzle Game</div>
-                    </div>
-
-                    <div class="project-info">
-                        <h3>Sherlock Holmes: Hidden Objects</h3>
-                        <p class="project-desc">
-                            A detective hidden object game featuring custom branching dialogue scripts, immersive
-                            audio-visual feedback, and a custom Unity Editor level creation tool to place object items
-                            efficiently.
-                        </p>
-                        <div class="project-tech">
-                            <span>Unity (C#)</span>
-                            <span>Editor Extensions</span>
-                            <span>Figma</span>
-                            <span>AI Assets</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://play.google.com/store/apps/details?id=com.kaha.hiddenobjects"
-                                target="_blank" class="btn-project btn-play">
-                                <i class="fa-brands fa-google-play"></i> Play Store
-                            </a>
-                            <a href="https://apps.apple.com/us/app/sherlock-holmes-hidden-object/id6748382055?l=vi"
-                                target="_blank" class="btn-project btn-play"
-                                style="background: rgba(255,255,255,0.1); color: white; border-color: rgba(255,255,255,0.2);">
-                                <i class="fa-brands fa-apple"></i> App Store
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Card 2: Uncover Lies -->
-                <div class="project-card glass" data-category="unity">
-                    <div class="project-media">
-                        <div class="project-thumbnail"
-                            style="background: linear-gradient(135deg, #00b8d4 0%, #00cc88 100%);">
-                            <i class="fa-solid fa-people-group card-icon"></i>
-                        </div>
-                        <div class="project-badge">Multiplayer Game</div>
-                    </div>
-
-                    <div class="project-info">
-                        <h3>Uncover Lies: Ai là Gián Điệp</h3>
-                        <p class="project-desc">
-                            A social deduction multiplayer game inspired by Undercover. Developed with a real-time
-                            online/local matchmaking lobby, session management, in-app purchases, localization, and a
-                            highly responsive UI/UX.
-                        </p>
-                        <div class="project-tech">
-                            <span>Unity (C#)</span>
-                            <span>Photon Fusion</span>
-                            <span>Figma</span>
-                            <span>Photoshop</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://play.google.com/store/apps/details?id=com.haka.undercover&hl=vi"
-                                target="_blank" class="btn-project btn-play">
-                                <i class="fa-brands fa-google-play"></i> Play Store
-                            </a>
-                            <a href="https://apps.apple.com/us/app/uncover-lies-k%E1%BA%BB-gi%E1%BA%A3-m%E1%BA%A1o-spy/id6745883418?l=vi"
-                                target="_blank" class="btn-project btn-play"
-                                style="background: rgba(255,255,255,0.1); color: white; border-color: rgba(255,255,255,0.2);">
-                                <i class="fa-brands fa-apple"></i> App Store
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Card 3: Color Block Jam: Dragon Quest -->
-                <div class="project-card glass" data-category="unity">
-                    <div class="project-media">
-                        <div class="project-thumbnail"
-                            style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);">
-                            <i class="fa-solid fa-puzzle-piece card-icon" style="color: var(--primary);"></i>
-                        </div>
-                        <div class="project-badge">Puzzle Game</div>
-                    </div>
-
-                    <div class="project-info">
-                        <h3>Color Block Jam: Dragon Quest</h3>
-                        <p class="project-desc">
-                            A vibrant block puzzle game featuring strategic matching, progressive levels, and smooth
-                            visual effects. Built with optimized assets for mobile devices.
-                        </p>
-                        <div class="project-tech">
-                            <span>Unity (C#)</span>
-                            <span>Mobile Optimization</span>
-                            <span>UI/UX Design</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://apps.apple.com/us/app/color-block-jam-dragon-quest/id6745580872?l=vi"
-                                target="_blank" class="btn-project btn-play"
-                                style="background: rgba(255,255,255,0.1); color: white; border-color: rgba(255,255,255,0.2);">
-                                <i class="fa-brands fa-apple"></i> App Store
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Card 4: MyRoom Social Platform -->
-                <div class="project-card glass" data-category="web">
-                    <div class="project-media">
-                        <div class="project-thumbnail"
-                            style="background: linear-gradient(135deg, #00b8d4 0%, #00cc88 100%);">
-                            <i class="fa-solid fa-vr-cardboard card-icon"></i>
-                        </div>
-                        <div class="project-badge">3D Web / Babylon.js</div>
-                    </div>
-
-                    <div class="project-info">
-                        <h3>MyRoom</h3>
-                        <p class="project-desc">
-                            A virtual social platform enabling users to create, customize, and interact inside immersive
-                            3D virtual rooms. Developed with web graphics in Babylon.js and integrated with backend
-                            services.
-                        </p>
-                        <div class="project-tech">
-                            <span>Babylon.js</span>
-                            <span>Next.js</span>
-                            <span>Node.js</span>
-                            <span>Java</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://myroom.im/" target="_blank" class="btn-project btn-play">
-                                <i class="fa-solid fa-globe"></i> Visit Platform
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Card 5: Odoo HRM & ERP Modules -->
-                <div class="project-card glass" data-category="others">
-                    <div class="project-media">
-                        <div class="project-thumbnail"
-                            style="background: linear-gradient(135deg, #fee140 0%, #fa709a 100%);">
-                            <i class="fa-solid fa-gears card-icon"></i>
-                        </div>
-                        <div class="project-badge">ERP Modules</div>
-                    </div>
-
-                    <div class="project-info">
-                        <h3>Odoo ERP Custom Workflows</h3>
-                        <p class="project-desc">
-                            Designed and developed Odoo ERP system customizations for Human Resource Management (HRM),
-                            Employee Profiles, and internal Ticket Systems. Programmed database tables and REST API
-                            interfaces.
-                        </p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>Odoo ERP</span>
-                            <span>PostgreSQL</span>
-                            <span>REST API</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Card 6: Evergreen Garden -->
-                <div class="project-card glass" data-category="unity">
-                    <div class="project-media">
-                        <!-- Direct Video Showcase Embed -->
-                        <iframe src="https://www.youtube.com/embed/kV_mHByXnhg?start=50" title="Evergreen Garden Demo"
-                            frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen></iframe>
-                        <div class="project-badge">Simulation Game</div>
-                    </div>
-
-                    <div class="project-info">
-                        <h3>Evergreen Garden</h3>
-                        <p class="project-desc">
-                            A relaxing simulation and gardening game where players plant, water, and grow various types
-                            of flora. Features optimized resource rendering, interactive plant growth cycles, and
-                            peaceful audio design.
-                        </p>
-                        <div class="project-tech">
-                            <span>Unity (C#)</span>
-                            <span>Growth Algorithms</span>
-                            <span>Asset Optimization</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience / Journey Section -->
-    <section id="journey" class="journey-section section-padding scroll-reveal">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-tag">04. Milestones</span>
-                <h2 class="section-title">Career Timeline</h2>
-                <div class="underline"></div>
-            </div>
-
-            <!-- Timeline Structure -->
-            <div class="timeline">
-
-                <!-- Milestone 1: BS Degree -->
-                <div class="timeline-item">
-                    <div class="timeline-content glass">
-                        <div class="timeline-date">2019 - 2023</div>
-                        <h3>Bachelor of Software Engineering</h3>
-                        <h4>Industrial University of Ho Chi Minh City</h4>
-                        <p>
-                            Graduated with a GPA of 2.84/4. Honored with the **Outstanding Graduation Project Award**
-                            (2022-2023). Developed analytical, OOP structures, and software architecture fundamentals.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Milestone 2: EQuest Odoo Developer -->
-                <div class="timeline-item">
-                    <div class="timeline-content glass">
-                        <div class="timeline-date">03/2023 - 03/2025</div>
-                        <h3>Full Stack Developer (Odoo)</h3>
-                        <h4>EQuest Education Group</h4>
-                        <p>
-                            Designed and programmed customized Odoo ERP modules for Human Resource Management (HRM),
-                            Ticket Systems, and business workflows. Maintained REST APIs and integrated third-party
-                            systems.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Milestone 3: VTC Academy Unity Teacher -->
-                <div class="timeline-item">
-                    <div class="timeline-content glass">
-                        <div class="timeline-date">03/2025 - 09/2025</div>
-                        <h3>Unity Game Programming Teacher</h3>
-                        <h4>VTC Academy</h4>
-                        <p>
-                            Designed syllabuses and taught game coding in Unity (2D, 3D, AR/VR Quest 3) and multiplayer
-                            networking (Photon PUN 2, Fusion, Mirror). Founded "Phát Lập Trình Game" YouTube channel to
-                            educate dev communities.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Milestone 4: Master Degree -->
-                <div class="timeline-item">
-                    <div class="timeline-content glass">
-                        <div class="timeline-date">2025 - Present</div>
-                        <h3>Master of Computer Science (M.S.)</h3>
-                        <h4>Industrial University of Ho Chi Minh City</h4>
-                        <p>
-                            Currently pursuing a Master's degree in Computer Science, deepening knowledge in advanced
-                            algorithms, artificial intelligence, and scalable system architectures. Current GPA: 2.85/4.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Milestone 5: Visiov Studio Unity Developer -->
-                <div class="timeline-item">
-                    <div class="timeline-content glass">
-                        <div class="timeline-date">09/2025 - 04/2026</div>
-                        <h3>Unity Game Developer</h3>
-                        <h4>Visiov Studio</h4>
-                        <p>
-                            Designed scalable architectures for multiplayer mobile games using Photon Fusion/Mirror.
-                            Programmed customized Unity Editor tools to automate workflows and optimized loading
-                            times/frame rates.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Milestone 6: Babylon.js Developer -->
-                <div class="timeline-item">
-                    <div class="timeline-content glass">
-                        <div class="timeline-date">04/2026 - 07/2026</div>
-                        <h3>Babylon.js Developer</h3>
-                        <h4>Blue Dragon Communications</h4>
-                        <p>
-                            Developed the MyRoom social web platform. Engineered interactive 3D rooms on the web browser
-                            in Babylon.js and integrated them with frontend user dashboards and Node/Java backend
-                            layers.
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section section-padding scroll-reveal">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-tag">05. Collaboration</span>
-                <h2 class="section-title">Let's Connect</h2>
-                <div class="underline"></div>
-            </div>
-
-            <div class="contact-content-wrapper">
-                <div class="contact-intro text-center">
-                    <h3>Have a project in mind or looking to hire?</h3>
-                    <p>
-                        Feel free to reach out directly on any of the platforms listed below. I am open to full-time
-                        developer roles, game programmer challenges, and freelance collaborations. Let's create
-                        something impact-driven!
+                    <p class="hero__desc">
+                        Software Engineer specializing in modular Unity (C#) game architectures, real-time
+                        multiplayer networking (Photon Fusion, Mirror), custom Unity Editor tooling, and
+                        full-stack web/3D game platforms.
                     </p>
+
+                    <div class="hero__actions">
+                        <a href="#projects" class="btn btn--primary">
+                            <span>Explore Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="cv.html" class="btn btn--outline">
+                            <i class="fa-regular fa-file-lines"></i>
+                            <span>Interactive CV</span>
+                        </a>
+                        <a href="CV_NguyenVanPhat_Fullstack_New.pdf" target="_blank" class="btn btn--outline">
+                            <i class="fa-solid fa-download"></i>
+                            <span>PDF CV</span>
+                        </a>
+                    </div>
                 </div>
 
-                <div class="contact-channels-grid">
-                    <a href="mailto:nguyenvanphat911@gmail.com" class="channel-card glass">
-                        <div class="channel-icon mail-color">
+                <!-- Developer Summary Card -->
+                <aside class="card hero-card" aria-label="Quick Developer Summary">
+                    <div class="hero-card__header">
+                        <img src="avatar.webp" alt="Nguyen Van Phat" class="hero-card__avatar">
+                        <div>
+                            <h2 style="font-size: 1.2rem;">Nguyen Van Phat</h2>
+                            <p class="hero-card__role">Unity &amp; Full Stack Developer</p>
+                        </div>
+                    </div>
+
+                    <div class="hero-card__stats">
+                        <div class="stat-box">
+                            <div class="stat-box__value">3+ Years</div>
+                            <div class="stat-box__label">Unity &amp; Full Stack Dev</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-box__value" style="color: var(--g-blue);">400+ Players</div>
+                            <div class="stat-box__label">PokiEgo Live &amp; 100+ Discord</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-box__value" style="color: var(--g-blue);">900+</div>
+                            <div class="stat-box__label">YouTube Subscribers</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-box__value">2.84 / 4</div>
+                            <div class="stat-box__label">B.E. Software Engineering</div>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                        <span class="chip">Unity (C#)</span>
+                        <span class="chip">Photon / Mirror</span>
+                        <span class="chip">Editor Tools</span>
+                        <span class="chip">Next.js / Node.js</span>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="section section--surface reveal">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__eyebrow section__eyebrow--blue">01. About Me</span>
+                    <h2 class="section__title">Objective &amp; Background</h2>
+                    <p class="section__subtitle">
+                        Combining strong software engineering fundamentals with AI-assisted development and 3D interactive systems.
+                    </p>
+                    <div class="section__bar section__bar--blue" aria-hidden="true"></div>
+                </div>
+
+                <div class="about__grid">
+                    <div class="card about__story">
+                        <h3>Objective</h3>
+                        <p>
+                            Unity &amp; Full Stack Developer with experience building 2D/3D mobile games, real-time
+                            multiplayer servers, and web platforms. Looking for a Unity Developer role to build
+                            gameplay systems, Editor tools, and optimize performance.
+                        </p>
+                        <p>
+                            I hold a Bachelor's degree in <strong>Software Engineering</strong> from the
+                            <strong>Industrial University of Ho Chi Minh City (IUH)</strong> (2019–2023, GPA 2.84/4.0),
+                            where my graduation work received the <strong>Outstanding Graduation Project Award</strong>.
+                        </p>
+                        <p>
+                            Across my career, I have shipped cross-platform multiplayer mobile games at
+                            <strong>Visiov Studio</strong>, taught Unity &amp; VR/AR (Quest 3) at
+                            <strong>VTC Academy</strong>, built 3D virtual rooms with <strong>Babylon.js</strong> at
+                            <strong>Blue Dragon Communications</strong>, and launched <strong>PokiEgo</strong> serving
+                            400+ active players.
+                        </p>
+                    </div>
+
+                    <div class="about__facts">
+                        <div class="card fact-item">
+                            <div class="fact-item__icon skill-card__icon--blue">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <div class="fact-item__label">Education</div>
+                                <div class="fact-item__value">B.E. Software Engineering — IUH (GPA 2.84/4)</div>
+                            </div>
+                        </div>
+
+                        <div class="card fact-item">
+                            <div class="fact-item__icon skill-card__icon--red">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <div class="fact-item__label">Location</div>
+                                <div class="fact-item__value">Binh Thanh, Ho Chi Minh City, Vietnam</div>
+                            </div>
+                        </div>
+
+                        <div class="card fact-item">
+                            <div class="fact-item__icon skill-card__icon--yellow">
+                                <i class="fa-brands fa-youtube"></i>
+                            </div>
+                            <div>
+                                <div class="fact-item__label">Creator &amp; Educator</div>
+                                <div class="fact-item__value">Phát Lập Trình Game (900+ subscribers)</div>
+                            </div>
+                        </div>
+
+                        <div class="card fact-item">
+                            <div class="fact-item__icon skill-card__icon--green">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div>
+                                <div class="fact-item__label">Interests</div>
+                                <div class="fact-item__value">Web Platforms &amp; Mobile Game Engineering</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section reveal">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__eyebrow section__eyebrow--red">02. Technical Expertise</span>
+                    <h2 class="section__title">Skills &amp; Tech Stack</h2>
+                    <p class="section__subtitle">
+                        Full-stack web, 3D graphics, game engineering, and AI-powered developer tooling.
+                    </p>
+                    <div class="section__bar section__bar--red" aria-hidden="true"></div>
+                </div>
+
+                <div class="skills__grid">
+                    <!-- 1. Unity & Game Architecture -->
+                    <article class="card skill-card skill-card--blue">
+                        <div class="skill-card__head">
+                            <div class="skill-card__icon skill-card__icon--blue">
+                                <i class="fa-brands fa-unity"></i>
+                            </div>
+                            <h3 class="skill-card__title">Unity &amp; Game Engineering</h3>
+                        </div>
+                        <div class="skill-card__tags">
+                            <span class="chip chip--blue">Unity 2D/3D</span>
+                            <span class="chip">C#</span>
+                            <span class="chip">Photon Fusion / Mirror</span>
+                            <span class="chip">Editor Extensions</span>
+                            <span class="chip">Addressables &amp; AdMob</span>
+                        </div>
+                        <div class="skill-meter">
+                            <div class="skill-meter__info">
+                                <span>Unity Architecture &amp; Multiplayer</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="skill-meter__track">
+                                <div class="skill-meter__fill skill-meter__fill--blue" data-width="92%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Languages -->
+                    <article class="card skill-card skill-card--yellow">
+                        <div class="skill-card__head">
+                            <div class="skill-card__icon skill-card__icon--yellow">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <h3 class="skill-card__title">Languages</h3>
+                        </div>
+                        <div class="skill-card__tags">
+                            <span class="chip chip--yellow">C#</span>
+                            <span class="chip">TypeScript</span>
+                            <span class="chip">C++</span>
+                            <span class="chip">Java</span>
+                            <span class="chip">Python</span>
+                        </div>
+                        <div class="skill-meter">
+                            <div class="skill-meter__info">
+                                <span>Core Programming</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="skill-meter__track">
+                                <div class="skill-meter__fill skill-meter__fill--yellow" data-width="88%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. 3D & Web Game Engines -->
+                    <article class="card skill-card skill-card--green">
+                        <div class="skill-card__head">
+                            <div class="skill-card__icon skill-card__icon--green">
+                                <i class="fa-solid fa-cubes"></i>
+                            </div>
+                            <h3 class="skill-card__title">3D &amp; Web Engines</h3>
+                        </div>
+                        <div class="skill-card__tags">
+                            <span class="chip chip--green">Phaser 3</span>
+                            <span class="chip">Babylon.js</span>
+                            <span class="chip">Three.js</span>
+                            <span class="chip">AR/VR (Quest 3)</span>
+                        </div>
+                        <div class="skill-meter">
+                            <div class="skill-meter__info">
+                                <span>WebGL &amp; Interactive 3D</span>
+                                <span>86%</span>
+                            </div>
+                            <div class="skill-meter__track">
+                                <div class="skill-meter__fill skill-meter__fill--green" data-width="86%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Web & Real-Time -->
+                    <article class="card skill-card skill-card--red">
+                        <div class="skill-card__head">
+                            <div class="skill-card__icon skill-card__icon--red">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                            <h3 class="skill-card__title">Web &amp; Real-Time</h3>
+                        </div>
+                        <div class="skill-card__tags">
+                            <span class="chip chip--red">React / Next.js</span>
+                            <span class="chip">Node.js / Express</span>
+                            <span class="chip">Socket.IO</span>
+                            <span class="chip">WebSocket</span>
+                        </div>
+                        <div class="skill-meter">
+                            <div class="skill-meter__info">
+                                <span>Full Stack Web</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-meter__track">
+                                <div class="skill-meter__fill skill-meter__fill--red" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. AI Dev Tools -->
+                    <article class="card skill-card skill-card--blue">
+                        <div class="skill-card__head">
+                            <div class="skill-card__icon skill-card__icon--blue">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <h3 class="skill-card__title">AI Dev Tools</h3>
+                        </div>
+                        <div class="skill-card__tags">
+                            <span class="chip chip--blue">Claude Code</span>
+                            <span class="chip">Gemini</span>
+                            <span class="chip">Cursor</span>
+                            <span class="chip">ChatGPT</span>
+                            <span class="chip">GitHub Copilot</span>
+                        </div>
+                        <div class="skill-meter">
+                            <div class="skill-meter__info">
+                                <span>AI-Assisted Workflow</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-meter__track">
+                                <div class="skill-meter__fill skill-meter__fill--blue" data-width="90%"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6. APIs, Databases & Cloud -->
+                    <article class="card skill-card skill-card--red">
+                        <div class="skill-card__head">
+                            <div class="skill-card__icon skill-card__icon--red">
+                                <i class="fa-solid fa-server"></i>
+                            </div>
+                            <h3 class="skill-card__title">APIs, Data &amp; Cloud</h3>
+                        </div>
+                        <div class="skill-card__tags">
+                            <span class="chip chip--red">PostgreSQL / Redis</span>
+                            <span class="chip">MongoDB / REST</span>
+                            <span class="chip">Docker / CI/CD</span>
+                            <span class="chip">Cloudflare Workers / AWS</span>
+                        </div>
+                        <div class="skill-meter">
+                            <div class="skill-meter__info">
+                                <span>Backend &amp; Infrastructure</span>
+                                <span>82%</span>
+                            </div>
+                            <div class="skill-meter__track">
+                                <div class="skill-meter__fill skill-meter__fill--red" data-width="82%"></div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Timeline Section -->
+        <section id="experience" class="section section--surface reveal">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__eyebrow section__eyebrow--yellow">03. Career Journey</span>
+                    <h2 class="section__title">Work Experience &amp; Education</h2>
+                    <p class="section__subtitle">
+                        Roles across 3D web platforms, mobile game studios, and technical instruction.
+                    </p>
+                    <div class="section__bar section__bar--yellow" aria-hidden="true"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- 1. Blue Dragon Communications -->
+                    <article class="timeline__item">
+                        <span class="timeline__dot" aria-hidden="true"></span>
+                        <div class="card timeline__card">
+                            <div class="timeline__meta">
+                                <h3>Babylon.js Developer</h3>
+                                <span class="chip chip--blue">04/2026 – 07/2026</span>
+                            </div>
+                            <div class="timeline__org">BLUE DRAGON COMMUNICATIONS</div>
+                            <ul class="timeline__list">
+                                <li>Delivered immersive 3D social experiences by enabling users to create, customize, and interact within virtual rooms (<strong>MyRoom</strong>).</li>
+                                <li>Enhanced platform scalability and user engagement through interactive Babylon.js environments, full-stack development (Java, Node.js, Next.js), and real-time social features.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- 2. Visiov Studio (Full-time) -->
+                    <article class="timeline__item">
+                        <span class="timeline__dot" aria-hidden="true"></span>
+                        <div class="card timeline__card">
+                            <div class="timeline__meta">
+                                <h3>Unity Developer</h3>
+                                <span class="chip chip--red">09/2025 – 04/2026</span>
+                            </div>
+                            <div class="timeline__org">Visiov Studio</div>
+                            <ul class="timeline__list">
+                                <li>Improved code scalability and maintainability by building modular architectures for 2D and 3D Unity games.</li>
+                                <li>Delivered seamless multiplayer experiences using Photon PUN and Mirror for real-time synchronization and matchmaking.</li>
+                                <li>Enhanced game performance and monetization through memory optimization, stable frame rates, faster loading, and Google AdMob integration.</li>
+                                <li>Accelerated development workflows by creating custom Unity Editor tools and automating repetitive tasks for remote teams.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- 3. VTC Academy -->
+                    <article class="timeline__item">
+                        <span class="timeline__dot" aria-hidden="true"></span>
+                        <div class="card timeline__card">
+                            <div class="timeline__meta">
+                                <h3>Unity Game Programming Teacher</h3>
+                                <span class="chip chip--yellow">02/2025 – 09/2025</span>
+                            </div>
+                            <div class="timeline__org">VTC Academy</div>
+                            <ul class="timeline__list">
+                                <li>Designed syllabuses for teaching Unity game development: 2D, 3D, and AR/VR (Quest 3).</li>
+                                <li>Taught multiplayer online game architecture using Photon PUN 2, Photon Fusion, and Mirror.</li>
+                                <li>Founded the YouTube channel <strong>Phát Lập Trình Game</strong> (900+ subscribers).</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- 4. Visiov Studio (Freelancer) -->
+                    <article class="timeline__item">
+                        <span class="timeline__dot" aria-hidden="true"></span>
+                        <div class="card timeline__card">
+                            <div class="timeline__meta">
+                                <h3>Unity Developer (Freelancer)</h3>
+                                <span class="chip chip--green">02/2023 – 02/2025</span>
+                            </div>
+                            <div class="timeline__org">Visiov Studio</div>
+                            <ul class="timeline__list">
+                                <li>Developed core 2D/3D game mechanics, UI screens, and interactive behaviors on a task-by-task basis for various mobile projects.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- 5. Education -->
+                    <article class="timeline__item">
+                        <span class="timeline__dot" aria-hidden="true"></span>
+                        <div class="card timeline__card">
+                            <div class="timeline__meta">
+                                <h3>Major: Software Engineer</h3>
+                                <span class="chip chip--blue">2019 – 2023</span>
+                            </div>
+                            <div class="timeline__org">Industrial University of Ho Chi Minh City (IUH)</div>
+                            <ul class="timeline__list">
+                                <li>Graduated with GPA <strong>2.84 / 4.0</strong> and honored with the <strong>Outstanding Graduation Project Award</strong> (2022–2023).</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="section reveal">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__eyebrow section__eyebrow--green">04. Portfolio</span>
+                    <h2 class="section__title">Featured Projects</h2>
+                    <p class="section__subtitle">
+                        Published mobile games, real-time 3D web platforms, and enterprise software solutions.
+                    </p>
+                    <div class="section__bar section__bar--green" aria-hidden="true"></div>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="filter-tabs" role="tablist" aria-label="Project Categories">
+                    <button class="filter-tab is-active" data-filter="all" type="button">All Projects</button>
+                    <button class="filter-tab" data-filter="web" type="button">Web &amp; 3D</button>
+                    <button class="filter-tab" data-filter="unity" type="button">Unity Games</button>
+                </div>
+
+                <!-- Flagship Key Project: PokiEgo -->
+                <article class="card flagship-project project-card" data-category="web">
+                    <div class="flagship-project__header">
+                        <div>
+                            <span class="chip chip--blue" style="margin-bottom: 10px;">
+                                Personal Project &bull; 400+ Players &bull; 100+ Discord
+                            </span>
+                            <h3 style="font-size: 1.5rem; margin-bottom: 6px;">PokiEgo – Thế Giới Thần Thú</h3>
+                            <p style="max-width: 720px; font-size: 0.96rem;">
+                                TypeScript monorepo consisting of a <strong>Phaser 3</strong> game client,
+                                <strong>Node.js + Express + Socket.IO</strong> game server, <strong>React 19 + Tailwind CSS v4</strong>
+                                admin portal, and shared DTOs. Deployed on <strong>Cloudflare Workers</strong> with
+                                <strong>400+ registered players</strong>, <strong>8,100+ battles</strong>, and
+                                <strong>500+ playtime hours</strong>.
+                            </p>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="https://pokiego.phtverse-studio.workers.dev/" target="_blank" rel="noopener"
+                                class="btn btn--primary btn--sm">
+                                <i class="fa-solid fa-gamepad"></i> Play PokiEgo
+                            </a>
+                            <a href="https://discord.gg/HwbzvQ6xH" target="_blank" rel="noopener"
+                                class="btn btn--outline btn--sm">
+                                <i class="fa-brands fa-discord"></i> Discord (100+)
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flagship-project__gallery">
+                        <figure class="flagship-project__shot">
+                            <img src="assets/pokiego-players.webp"
+                                alt="PokiEgo Admin Portal showing 408+ registered players and live server metrics"
+                                loading="lazy">
+                            <figcaption class="flagship-project__caption">
+                                Live Player Management: 408+ Players, Real-Time Online &amp; Economy Telemetry
+                            </figcaption>
+                        </figure>
+                        <figure class="flagship-project__shot">
+                            <img src="assets/pokiego-analytics.webp"
+                                alt="PokiEgo Analytics Dashboard showing 8,164 battles and 501 hours played"
+                                loading="lazy">
+                            <figcaption class="flagship-project__caption">
+                                Production Analytics: 8,164 Battles &amp; 501h Total Playtime
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="project-card__tech" style="margin-bottom: 0;">
+                        <span class="chip">Phaser 3</span>
+                        <span class="chip">TypeScript</span>
+                        <span class="chip">Node.js / Socket.IO</span>
+                        <span class="chip">PostgreSQL / Redis</span>
+                        <span class="chip">React 19 + Tailwind v4</span>
+                        <span class="chip">Cloudflare Workers</span>
+                    </div>
+                </article>
+
+                <div class="projects__grid">
+                    <!-- 1. MyRoom -->
+                    <article class="card project-card" data-category="web">
+                        <div class="project-card__media">
+                            <img src="assets/myroom.webp" alt="MyRoom 3D Virtual Social Platform" loading="lazy">
+                            <span class="project-card__badge">3D Web / Full Stack</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">MyRoom</h3>
+                            <p class="project-card__desc">
+                                Interactive 3D social web platform enabling users to create, customize, and interact inside
+                                virtual rooms in real time.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="chip chip--blue">Babylon.js</span>
+                                <span class="chip">Next.js</span>
+                                <span class="chip">Node.js</span>
+                                <span class="chip">Java</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://myroom.im/" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Visit Platform
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Uncover Lies -->
+                    <article class="card project-card" data-category="unity">
+                        <div class="project-card__media">
+                            <img src="assets/uncover-lies.webp" alt="Uncover Lies – Ai Là Gián Điệp Screenshots" loading="lazy">
+                            <span class="project-card__badge">Multiplayer Game</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Uncover Lies – Ai Là Gián Điệp</h3>
+                            <p class="project-card__desc">
+                                Cross-platform social deduction game featuring real-time multiplayer matchmaking, session
+                                management, in-app purchases, and localization.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="chip chip--red">Unity (C#)</span>
+                                <span class="chip">Photon Fusion</span>
+                                <span class="chip">Figma</span>
+                                <span class="chip">Photoshop</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://play.google.com/store/apps/details?id=com.haka.undercover&hl=vi"
+                                    target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                                    <i class="fa-brands fa-google-play"></i> Google Play
+                                </a>
+                                <a href="https://apps.apple.com/us/app/id6745883418" target="_blank" rel="noopener"
+                                    class="btn btn--outline btn--sm">
+                                    <i class="fa-brands fa-apple"></i> App Store
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. Sherlock Holmes -->
+                    <article class="card project-card" data-category="unity">
+                        <div class="project-card__media">
+                            <iframe src="https://www.youtube.com/embed/GYeIEJVtVZI" title="Sherlock Holmes Demo"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen loading="lazy"></iframe>
+                            <span class="project-card__badge">Puzzle Game</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Sherlock Holmes – Hidden Objects</h3>
+                            <p class="project-card__desc">
+                                Story-driven hidden object game with branching dialogues, audiovisual feedback, and custom
+                                Unity Editor tools for rapid level production.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="chip chip--yellow">Unity (C#)</span>
+                                <span class="chip">Editor Extensions</span>
+                                <span class="chip">Figma</span>
+                                <span class="chip">AI Assets</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://play.google.com/store/apps/details?id=com.kaha.hiddenobjects"
+                                    target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                                    <i class="fa-brands fa-google-play"></i> Google Play
+                                </a>
+                                <a href="https://apps.apple.com/us/app/id6748382055" target="_blank" rel="noopener"
+                                    class="btn btn--outline btn--sm">
+                                    <i class="fa-brands fa-apple"></i> App Store
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Color Block Jam -->
+                    <article class="card project-card" data-category="unity">
+                        <div class="project-card__media">
+                            <img src="assets/color-block-jam.webp" alt="Color Block Jam: Dragon Quest Screenshots" loading="lazy">
+                            <span class="project-card__badge">Puzzle Game</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Color Block Jam: Dragon Quest</h3>
+                            <p class="project-card__desc">
+                                Strategic block-matching puzzle game with progressive levels, smooth UI transitions, and
+                                mobile-optimized rendering.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="chip chip--yellow">Unity (C#)</span>
+                                <span class="chip">UI Optimization</span>
+                                <span class="chip">Mobile</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://apps.apple.com/us/app/color-block-jam-dragon-quest/id6745580872?l=vi"
+                                    target="_blank" rel="noopener" class="btn btn--outline btn--sm">
+                                    <i class="fa-brands fa-apple"></i> App Store
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. Evergreen Garden -->
+                    <article class="card project-card" data-category="unity">
+                        <div class="project-card__media">
+                            <iframe src="https://www.youtube.com/embed/kV_mHByXnhg?start=50" title="Evergreen Garden Demo"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen loading="lazy"></iframe>
+                            <span class="project-card__badge">Simulation Game</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Evergreen Garden</h3>
+                            <p class="project-card__desc">
+                                Relaxing gardening simulation featuring custom plant growth algorithms, interactive care
+                                mechanics, and optimized resource rendering.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="chip chip--green">Unity (C#)</span>
+                                <span class="chip">Growth Algorithms</span>
+                                <span class="chip">Optimization</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Honors & Awards Section -->
+        <section id="awards" class="section section--surface reveal">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__eyebrow section__eyebrow--blue">05. Recognition</span>
+                    <h2 class="section__title">Honors &amp; Awards</h2>
+                    <div class="section__bar section__bar--blue" aria-hidden="true"></div>
+                </div>
+
+                <div class="awards__grid">
+                    <article class="card award-card">
+                        <div class="award-card__icon skill-card__icon--blue">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div>
+                            <span class="chip chip--blue" style="margin-bottom: 8px;">2022 – 2023</span>
+                            <h3 style="font-size: 1.05rem; margin-bottom: 4px;">Outstanding Graduation Project</h3>
+                            <p style="font-size: 0.9rem;">Industrial University of Ho Chi Minh City</p>
+                        </div>
+                    </article>
+
+                    <article class="card award-card">
+                        <div class="award-card__icon skill-card__icon--yellow">
+                            <i class="fa-solid fa-flask"></i>
+                        </div>
+                        <div>
+                            <span class="chip chip--yellow" style="margin-bottom: 8px;">2018 – 2019</span>
+                            <h3 style="font-size: 1.05rem; margin-bottom: 4px;">Encouragement Prize</h3>
+                            <p style="font-size: 0.9rem;">Scientific Research Competition</p>
+                        </div>
+                    </article>
+
+                    <article class="card award-card">
+                        <div class="award-card__icon skill-card__icon--green">
+                            <i class="fa-solid fa-medal"></i>
+                        </div>
+                        <div>
+                            <span class="chip chip--green" style="margin-bottom: 8px;">2017 – 2018</span>
+                            <h3 style="font-size: 1.05rem; margin-bottom: 4px;">Bronze Medal</h3>
+                            <p style="font-size: 0.9rem;">STEM Physics Competition</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section reveal">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__eyebrow section__eyebrow--red">06. Collaboration</span>
+                    <h2 class="section__title">Let's Connect</h2>
+                    <p class="section__subtitle">
+                        Open to Full Stack Developer roles, 3D Web / Unity engineering challenges, and freelance collaborations.
+                    </p>
+                    <div class="section__bar section__bar--red" aria-hidden="true"></div>
+                </div>
+
+                <div class="contact__grid">
+                    <a href="mailto:nguyenvanphat911@gmail.com" class="card channel-card">
+                        <div class="channel-card__icon skill-card__icon--blue">
                             <i class="fa-solid fa-envelope"></i>
                         </div>
-                        <div class="channel-detail">
-                            <span>Email Me Directly</span>
-                            <h4>nguyenvanphat911@gmail.com</h4>
+                        <div>
+                            <span class="channel-card__label">Email Me</span>
+                            <span class="channel-card__value">nguyenvanphat911@gmail.com</span>
                         </div>
                     </a>
 
-                    <a href="tel:0938649707" class="channel-card glass">
-                        <div class="channel-icon phone-color">
+                    <a href="tel:0938649707" class="card channel-card">
+                        <div class="channel-card__icon skill-card__icon--green">
                             <i class="fa-solid fa-phone"></i>
                         </div>
-                        <div class="channel-detail">
-                            <span>Call Me Directly</span>
-                            <h4>0938 649 707</h4>
+                        <div>
+                            <span class="channel-card__label">Phone</span>
+                            <span class="channel-card__value">0938 649 707</span>
                         </div>
                     </a>
 
-                    <a href="https://www.youtube.com/@phatlaptrinhgame" target="_blank" class="channel-card glass">
-                        <div class="channel-icon youtube-color">
-                            <i class="fa-brands fa-youtube"></i>
-                        </div>
-                        <div class="channel-detail">
-                            <span>YouTube Dev Channel</span>
-                            <h4>Phát Lập Trình Game</h4>
-                        </div>
-                    </a>
-
-                    <a href="https://github.com/Phatjiro" target="_blank" class="channel-card glass">
-                        <div class="channel-icon github-color">
+                    <a href="https://github.com/Phatjiro" target="_blank" rel="noopener" class="card channel-card">
+                        <div class="channel-card__icon skill-card__icon--yellow">
                             <i class="fa-brands fa-github"></i>
                         </div>
-                        <div class="channel-detail">
-                            <span>Browse My Repositories</span>
-                            <h4>github.com/Phatjiro</h4>
+                        <div>
+                            <span class="channel-card__label">GitHub</span>
+                            <span class="channel-card__value">github.com/Phatjiro</span>
+                        </div>
+                    </a>
+
+                    <a href="https://www.youtube.com/@phatlaptrinhgame" target="_blank" rel="noopener"
+                        class="card channel-card">
+                        <div class="channel-card__icon skill-card__icon--red">
+                            <i class="fa-brands fa-youtube"></i>
+                        </div>
+                        <div>
+                            <span class="channel-card__label">YouTube Channel</span>
+                            <span class="channel-card__value">Phát Lập Trình Game</span>
                         </div>
                     </a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container footer-container">
-            <p>&copy; 2026 Phatjiro - Fullstack Developer Dev</p>
+        <div class="container footer__inner">
+            <p>&copy; 2026 <strong>Nguyen Van Phat (Phatjiro)</strong>. Built with clean HTML, CSS &amp; JS.</p>
+            <div style="display: flex; gap: 16px;">
+                <a href="cv.html" style="color: var(--g-blue); font-weight: 600;">Interactive CV</a>
+                <a href="CV_NguyenVanPhat_Fullstack_New.pdf" target="_blank" style="color: var(--text-secondary);">Download PDF</a>
+            </div>
         </div>
     </footer>
 
-    <!-- JavaScript Sources (Modular loading) -->
-    <script defer src="js/particles.js"></script>
     <script defer src="js/main.js"></script>
 </body>
 

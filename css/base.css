@@ -1,67 +1,41 @@
 /* ==========================================================================
-   RESET & BASE STYLES
+   BASE RESET & TYPOGRAPHY
    ========================================================================== */
-* {
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
-    font-family: var(--font-secondary);
-    color: var(--text-primary);
-    background-color: var(--bg-dark);
-    overflow-x: hidden;
+    scroll-padding-top: calc(var(--nav-height) + 16px);
+    font-size: 16px;
 }
 
 body {
-    min-height: 100vh;
-    line-height: 1.6;
+    font-family: var(--font-body);
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
+    transition: background-color var(--transition-base), color var(--transition-base);
 }
 
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-    width: 8px;
-}
-
-::-webkit-scrollbar-track {
-    background: var(--bg-dark);
-}
-
-::-webkit-scrollbar-thumb {
-    background: linear-gradient(var(--primary), var(--secondary));
-    border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: var(--primary);
-}
-
-/* Common Layout Utilities */
-.container {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 24px;
-}
-
-section {
-    position: relative;
-    z-index: 2;
-}
-
-.section-padding {
-    padding: 100px 0;
-}
-
-/* Typography Base */
 h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-primary);
+    font-family: var(--font-heading);
     color: var(--text-primary);
     font-weight: 700;
+    line-height: 1.25;
     letter-spacing: -0.02em;
+}
+
+p {
+    color: var(--text-secondary);
 }
 
 a {
@@ -69,95 +43,124 @@ a {
     text-decoration: none;
 }
 
-button, input, textarea {
-    font-family: inherit;
+ul, ol {
+    list-style: none;
 }
 
-/* Particles Canvas Background */
-#particles-canvas {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 1;
-    pointer-events: none;
-}
-
-/* Scroll Progress Bar */
-.scroll-progress {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 0%;
-    height: 4px;
-    background: var(--gradient-primary);
-    z-index: 1000;
-}
-
-/* Utility Elements */
-.gradient-text {
-    background: var(--gradient-primary);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.highlight {
-    color: var(--primary);
-}
-
-.underline {
-    width: 60px;
-    height: 4px;
-    background: var(--gradient-primary);
-    margin: 15px auto 0;
-    border-radius: 2px;
-}
-
-.section-tag {
-    font-size: 14px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--secondary);
+img, svg {
     display: block;
-    margin-bottom: 8px;
+    max-width: 100%;
 }
 
-.section-header {
-    margin-bottom: 60px;
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: inherit;
 }
 
-.section-title {
-    font-size: 36px;
-    font-weight: 800;
+:focus-visible {
+    outline: 2px solid var(--g-blue);
+    outline-offset: 3px;
 }
 
-/* Glassmorphism Styling */
-.glass {
-    background: var(--bg-card);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid var(--border-color);
-    box-shadow: var(--shadow-sm);
-    border-radius: 16px;
-    transition: var(--transition-normal);
+/* ==========================================================================
+   LAYOUT CONTAINERS & SECTION UTILITIES
+   ========================================================================== */
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: 24px;
 }
 
-.glass:hover {
-    border-color: rgba(0, 184, 212, 0.3);
-    box-shadow: var(--shadow-glow);
-    background: var(--bg-card-hover);
+.section {
+    padding-block: 88px;
+    position: relative;
 }
 
-/* Scroll Entrance Animation Class */
-.scroll-reveal {
+.section--surface {
+    background-color: var(--bg-surface);
+}
+
+.section__header {
+    text-align: center;
+    max-width: 640px;
+    margin-inline: auto;
+    margin-bottom: 52px;
+}
+
+.section__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-heading);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 5px 12px;
+    border-radius: var(--radius-sm);
+    margin-bottom: 14px;
+    color: var(--text-secondary);
+    background-color: var(--bg-surface-alt);
+    border: 1px solid var(--border-subtle);
+}
+
+.section__eyebrow--blue,
+.section__eyebrow--red,
+.section__eyebrow--yellow,
+.section__eyebrow--green {
+    color: var(--text-secondary);
+    background-color: var(--bg-surface-alt);
+}
+
+.section__title {
+    font-size: clamp(1.85rem, 3.5vw, 2.5rem);
+    margin-bottom: 12px;
+}
+
+.section__subtitle {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+}
+
+/* Subtle Neutral Section Divider Bar */
+.section__bar {
+    width: 44px;
+    height: 3px;
+    border-radius: var(--radius-pill);
+    margin: 16px auto 0;
+    background-color: var(--border-strong);
+}
+
+.section__bar--blue,
+.section__bar--red,
+.section__bar--yellow,
+.section__bar--green {
+    background-color: var(--border-strong);
+}
+
+/* Scroll Reveal Animation */
+.reveal {
     opacity: 0;
-    transform: translateY(40px);
-    transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+    transform: translateY(22px);
+    transition: opacity var(--transition-slow), transform var(--transition-slow);
 }
 
-.scroll-reveal.reveal {
+.reveal.is-visible {
     opacity: 1;
     transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }

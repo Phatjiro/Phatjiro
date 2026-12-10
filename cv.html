@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV — Nguyen Van Phat | Unity &amp; Full Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="css/cv.css">
+</head>
+
+<body>
+    <!-- Action Toolbar (hidden in print) -->
+    <div class="cv-toolbar">
+        <a href="index.html" class="cv-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Back to Portfolio</span>
+        </a>
+
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="CV_NguyenVanPhat_Fullstack_New.pdf" target="_blank" class="cv-btn">
+                <i class="fa-regular fa-file-pdf"></i>
+                <span>Original PDF</span>
+            </a>
+            <button type="button" class="cv-btn cv-btn--primary" onclick="window.print()">
+                <i class="fa-solid fa-print"></i>
+                <span>Print / Save as PDF</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- A4 CV Sheet -->
+    <main class="cv-sheet">
+        <!-- Left Sidebar -->
+        <aside class="cv-sidebar">
+            <div class="cv-profile">
+                <img src="avatar.webp" alt="Nguyen Van Phat" class="cv-profile__avatar">
+                <h1 class="cv-profile__name">Nguyen Van Phat</h1>
+                <div class="cv-profile__title">Unity &amp; Full Stack Developer</div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="cv-contact">
+                <div class="cv-contact__item">
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:0938649707">0938649707</a>
+                </div>
+                <div class="cv-contact__item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:nguyenvanphat911@gmail.com">nguyenvanphat911@gmail.com</a>
+                </div>
+                <div class="cv-contact__item">
+                    <i class="fa-brands fa-github"></i>
+                    <a href="https://github.com/Phatjiro" target="_blank" rel="noopener">github.com/Phatjiro</a>
+                </div>
+                <div class="cv-contact__item">
+                    <i class="fa-solid fa-globe"></i>
+                    <span><strong>Portfolio:</strong> <a href="https://phatjiro.github.io/Phatjiro/" target="_blank" rel="noopener">phatjiro.github.io/Phatjiro</a></span>
+                </div>
+                <div class="cv-contact__item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Binh Thanh, Ho Chi Minh City</span>
+                </div>
+                <div class="cv-contact__item">
+                    <i class="fa-regular fa-calendar"></i>
+                    <span>10/01/2001 &bull; Male</span>
+                </div>
+            </div>
+
+            <!-- Objective -->
+            <section>
+                <h2 class="cv-section-title">Objective</h2>
+                <p class="cv-objective">
+                    Unity &amp; Full Stack Developer with experience building 2D/3D mobile games, real-time
+                    multiplayer servers, and web platforms. Seeking a Unity Developer role to build gameplay
+                    systems, Editor tools, and optimize performance.
+                </p>
+            </section>
+
+            <!-- Skills -->
+            <section>
+                <h2 class="cv-section-title">Skills</h2>
+
+                <div class="cv-skill-group">
+                    <div class="cv-skill-group__name">Unity, C#, Photon Fusion, Mirror</div>
+                    <div class="cv-skill-group__items">Editor Extensions, Addressables, AdMob, AR/VR</div>
+                    <div class="cv-skill-bar"><span style="width: 92%;"></span></div>
+                </div>
+
+                <div class="cv-skill-group">
+                    <div class="cv-skill-group__name">C#, TypeScript, C++, Java, Python</div>
+                    <div class="cv-skill-bar"><span style="width: 88%;"></span></div>
+                </div>
+
+                <div class="cv-skill-group">
+                    <div class="cv-skill-group__name">Phaser 3, Babylon.js, Three.js</div>
+                    <div class="cv-skill-bar"><span style="width: 86%;"></span></div>
+                </div>
+
+                <div class="cv-skill-group">
+                    <div class="cv-skill-group__name">React, Next.js, Node.js, Socket.IO</div>
+                    <div class="cv-skill-group__items">Express, WebSocket, Tailwind CSS, Vite</div>
+                    <div class="cv-skill-bar"><span style="width: 85%;"></span></div>
+                </div>
+
+                <div class="cv-skill-group">
+                    <div class="cv-skill-group__name">AI Dev Tools</div>
+                    <div class="cv-skill-group__items">Claude Code, Gemini, Cursor, ChatGPT, GitHub Copilot</div>
+                    <div class="cv-skill-bar"><span style="width: 90%;"></span></div>
+                </div>
+
+                <div class="cv-skill-group">
+                    <div class="cv-skill-group__name">PostgreSQL, Redis, MongoDB, Docker, Cloud</div>
+                    <div class="cv-skill-group__items">RESTful API, CI/CD, AWS/GCP, Cloudflare Workers</div>
+                    <div class="cv-skill-bar"><span style="width: 82%;"></span></div>
+                </div>
+            </section>
+
+            <!-- Honors & Awards -->
+            <section>
+                <h2 class="cv-section-title">Honors &amp; Awards</h2>
+                <ul class="cv-simple-list">
+                    <li><strong>2022 – 2023:</strong> Outstanding Graduation Project Award</li>
+                    <li><strong>2018 – 2019:</strong> Encouragement Prize – Scientific Research Competition</li>
+                    <li><strong>2017 – 2018:</strong> Bronze Medal – STEM Physics Competition</li>
+                </ul>
+            </section>
+
+            <!-- Interests -->
+            <section>
+                <h2 class="cv-section-title">Interests</h2>
+                <ul class="cv-simple-list">
+                    <li>&bull; Full Stack Web &amp; Real-Time Systems</li>
+                    <li>&bull; Mobile &amp; Browser Game Development</li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- Right Main Column -->
+        <div class="cv-main">
+            <!-- Key Project Spotlight: PokiEgo (Primary Focus) -->
+            <section>
+                <h2 class="cv-section-title">Key Projects</h2>
+
+                <article class="cv-entry">
+                    <div class="cv-entry__head">
+                        <h3 class="cv-entry__role">PokiEgo – Thế Giới Thần Thú</h3>
+                        <span class="cv-entry__date">Personal Project</span>
+                    </div>
+                    <div class="cv-project-links">
+                        <span><strong>Live Game:</strong> <a href="https://pokiego.phtverse-studio.workers.dev/" target="_blank" rel="noopener">pokiego.phtverse-studio.workers.dev</a></span>
+                        <span><strong>Discord (100+):</strong> <a href="https://discord.gg/HwbzvQ6xH" target="_blank" rel="noopener">discord.gg/HwbzvQ6xH</a></span>
+                        <span><strong>Portfolio:</strong> <a href="https://phatjiro.github.io/Phatjiro/#projects" target="_blank" rel="noopener">phatjiro.github.io/Phatjiro</a></span>
+                    </div>
+
+                    <ul class="cv-entry__bullets">
+                        <li>Live Traction: Reached <strong>400+ registered players</strong>, <strong>8,100+ PvP &amp; stage battles</strong>, <strong>500+ total playtime hours</strong>, and a <strong>100+ member</strong> Discord community.</li>
+                        <li>Built a TypeScript monorepo consisting of a <strong>Phaser 3</strong> game client, <strong>Node.js + Express + Socket.IO</strong> game server, <strong>React 19 + Tailwind CSS v4</strong> admin portal, and shared DTO packages.</li>
+                        <li>Implemented server-authoritative 8&times;8 Match-3 PvP combat, turn-based state sync over WebSockets, pet progression, guilds, and World Bosses backed by <strong>PostgreSQL</strong> and <strong>Redis</strong>.</li>
+                        <li>Built a separate Admin Data Server &amp; Portal to track player retention, in-game economy, and live server metrics; deployed static client assets on <strong>Cloudflare Workers</strong>.</li>
+                    </ul>
+                    <div class="cv-tags">
+                        <span class="cv-tag">TypeScript</span>
+                        <span class="cv-tag">Phaser 3</span>
+                        <span class="cv-tag">Node.js / Express</span>
+                        <span class="cv-tag">Socket.IO</span>
+                        <span class="cv-tag">PostgreSQL / Redis</span>
+                        <span class="cv-tag">React 19</span>
+                        <span class="cv-tag">Cloudflare Workers</span>
+                    </div>
+                </article>
+
+                <article class="cv-entry">
+                    <div class="cv-entry__head">
+                        <h3 class="cv-entry__role">Uncover Lies – Ai Là Gián Điệp</h3>
+                    </div>
+                    <ul class="cv-entry__bullets">
+                        <li>Cross-platform multiplayer social deduction game with online matchmaking, session management, in-app purchases, and multi-language localization.</li>
+                        <li><a href="https://play.google.com/store/apps/details?id=com.haka.undercover" target="_blank" rel="noopener">Google Play</a> &bull; <a href="https://apps.apple.com/us/app/id6745883418" target="_blank" rel="noopener">App Store</a></li>
+                    </ul>
+                </article>
+
+                <article class="cv-entry">
+                    <div class="cv-entry__head">
+                        <h3 class="cv-entry__role">Sherlock Holmes – Hidden Objects</h3>
+                    </div>
+                    <ul class="cv-entry__bullets">
+                        <li>Hidden object puzzle game with branching dialogue scripts and custom Unity Editor tools for object placement and level setup.</li>
+                        <li><a href="https://play.google.com/store/apps/details?id=com.kaha.hiddenobjects" target="_blank" rel="noopener">Google Play</a> &bull; <a href="https://apps.apple.com/us/app/id6748382055" target="_blank" rel="noopener">App Store</a></li>
+                    </ul>
+                </article>
+            </section>
+
+            <!-- Work Experience -->
+            <section>
+                <h2 class="cv-section-title">Work Experience</h2>
+
+                <article class="cv-entry">
+                    <div class="cv-entry__head">
+                        <h3 class="cv-entry__role">Babylon.js Developer</h3>
+                        <span class="cv-entry__date">04/2026 – 07/2026</span>
+                    </div>
+                    <div class="cv-entry__org">BLUE DRAGON COMMUNICATIONS</div>
+                    <ul class="cv-entry__bullets">
+                        <li>Built interactive 3D virtual rooms in the browser using <strong>Babylon.js</strong>, allowing users to customize spaces and interact in real time (<a href="https://myroom.im/" target="_blank" rel="noopener">myroom.im</a>).</li>
+                        <li>Connected 3D room features with <strong>Next.js</strong> frontend views and <strong>Node.js / Java</strong> backend APIs.</li>
+                    </ul>
+                </article>
+
+                <article class="cv-entry">
+                    <div class="cv-entry__head">
+                        <h3 class="cv-entry__role">Unity Developer</h3>
+                        <span class="cv-entry__date">09/2025 – 04/2026</span>
+                    </div>
+                    <div class="cv-entry__org">Visiov Studio</div>
+                    <ul class="cv-entry__bullets">
+                        <li>Structured modular C# codebases for 2D/3D Unity mobile games and implemented real-time multiplayer sync/matchmaking using <strong>Photon PUN</strong> and <strong>Mirror</strong>.</li>
+                        <li>Reduced memory usage and loading times, integrated <strong>Google AdMob</strong>, and built custom Unity Editor tools to speed up level setup.</li>
+                    </ul>
+                </article>
+
+                <article class="cv-entry">
+                    <div class="cv-entry__head">
+                        <h3 class="cv-entry__role">Unity Game Programming Teacher</h3>
+                        <span class="cv-entry__date">02/2025 – 09/2025</span>
+                    </div>
+                    <div class="cv-entry__org">VTC Academy</div>
+                    <ul class="cv-entry__bullets">
+                        <li>Wrote syllabuses and taught 2D/3D Unity, Quest 3 AR/VR, and multiplayer networking (Photon PUN 2, Fusion, Mirror).</li>
+                        <li>Created the YouTube channel <strong>Phát Lập Trình Game</strong> (<strong>900+ subscribers</strong>) &bull; <a href="https://www.youtube.com/@phatlaptrinhgame" target="_blank" rel="noopener">youtube.com/@phatlaptrinhgame</a></li>
+                    </ul>
+                </article>
+
+                <article class="cv-entry">
+                    <div class="cv-entry__head">
+                        <h3 class="cv-entry__role">Unity Developer (Freelancer)</h3>
+                        <span class="cv-entry__date">02/2023 – 02/2025</span>
+                    </div>
+                    <div class="cv-entry__org">Visiov Studio</div>
+                    <ul class="cv-entry__bullets">
+                        <li>Implemented 2D/3D gameplay mechanics, UI screens, and interactive behaviors for mobile projects.</li>
+                    </ul>
+                </article>
+            </section>
+
+            <!-- Education -->
+            <section>
+                <h2 class="cv-section-title">Education</h2>
+                <div class="cv-edu-item__head">
+                    <div class="cv-edu-item__major">B.E. in Software Engineering — IUH</div>
+                    <span class="cv-entry__date">2019 – 2023</span>
+                </div>
+                <div class="cv-edu-item__meta">GPA: 2.84 / 4.0</div>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>
