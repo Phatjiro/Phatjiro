@@ -1,6 +1,3 @@
-/* ==========================================================================
-   PORTFOLIO INTERACTIVITY (Theme Toggle, Scroll Reveal, Filters, Typewriter)
-   ========================================================================== */
 document.addEventListener('DOMContentLoaded', () => {
     initThemeToggle();
     initNavbarScroll();
@@ -12,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
     initVideoEmbeds();
 });
 
-/* 1. Light / Dark Theme Toggle */
 function initThemeToggle() {
     const toggleBtn = document.getElementById('theme-toggle');
     const themeIcon = document.getElementById('theme-icon');
@@ -34,7 +30,6 @@ function initThemeToggle() {
     }
 }
 
-/* 2. Navbar Scroll Elevation */
 function initNavbarScroll() {
     const navbar = document.getElementById('navbar');
     if (!navbar) return;
@@ -47,7 +42,6 @@ function initNavbarScroll() {
     onScroll();
 }
 
-/* 3. Mobile Navigation Drawer */
 function initMobileNav() {
     const navToggle = document.getElementById('nav-toggle');
     const navMenu = document.getElementById('nav-menu');
@@ -71,7 +65,6 @@ function initMobileNav() {
     navLinks.forEach(link => link.addEventListener('click', closeMenu));
 }
 
-/* 4. 4-Color Scroll Progress Bar */
 function initScrollProgress() {
     const progressEl = document.getElementById('scroll-progress');
     if (!progressEl) return;
@@ -83,7 +76,6 @@ function initScrollProgress() {
     }, { passive: true });
 }
 
-/* 5. Scroll Reveal, Skill Meter Animation & Active Nav Highlight */
 function initScrollReveal() {
     const reveals = document.querySelectorAll('.reveal');
     const skillFills = document.querySelectorAll('.skill-meter__fill');
@@ -120,7 +112,6 @@ function initScrollReveal() {
     sections.forEach(sec => navObserver.observe(sec));
 }
 
-/* 6. Typewriter Effect */
 function initTypewriter() {
     const target = document.getElementById('typewriter');
     if (!target) return;
@@ -164,7 +155,6 @@ function initTypewriter() {
     setTimeout(tick, 1600);
 }
 
-/* 7. Project Category Filter */
 function initProjectFilter() {
     const tabs = document.querySelectorAll('.filter-tab');
     const cards = document.querySelectorAll('.project-card');
@@ -185,8 +175,8 @@ function initProjectFilter() {
     });
 }
 
-/* 8. YouTube Embed Fallback for Local file:// Preview */
 function initVideoEmbeds() {
+    // YouTube rejects iframe embeds loaded from file:// (Error 153); fall back to clickable thumbnails locally.
     if (window.location.protocol !== 'file:') return;
 
     document.querySelectorAll('.project-card__media iframe[src*="youtube.com/embed/"]').forEach(iframe => {

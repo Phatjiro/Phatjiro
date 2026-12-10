@@ -1,20 +1,14 @@
-/* ==========================================================================
-   STANDARDIZED UI COMPONENTS (BEM + Google Material 3 Inspired)
-   ========================================================================== */
-
-/* 1. Top Scroll Progress Bar */
 .scroll-progress {
     position: fixed;
     top: 0;
     left: 0;
     width: 0%;
     height: 3px;
-    background-color: var(--g-blue);
+    background-color: var(--accent);
     z-index: 1100;
     transition: width 80ms linear;
 }
 
-/* 2. Navigation Bar */
 .navbar {
     position: fixed;
     top: 0;
@@ -83,8 +77,8 @@
 }
 
 .nav-menu__link.is-active {
-    color: var(--g-blue);
-    background-color: var(--g-blue-soft);
+    color: var(--accent);
+    background-color: var(--accent-soft);
     font-weight: 600;
 }
 
@@ -117,7 +111,6 @@
     display: none;
 }
 
-/* 3. Buttons */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -138,15 +131,15 @@
 }
 
 .btn--primary {
-    background-color: var(--g-blue);
+    background-color: var(--accent);
     color: var(--text-inverse);
-    box-shadow: 0 2px 6px rgba(66, 133, 244, 0.32);
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.28);
 }
 
 .btn--primary:hover {
-    background-color: var(--g-blue-dark);
+    background-color: var(--accent-dark);
     transform: translateY(-1px);
-    box-shadow: 0 6px 16px rgba(66, 133, 244, 0.36);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.34);
 }
 
 .btn--outline {
@@ -157,23 +150,11 @@
 
 .btn--outline:hover {
     background-color: var(--bg-surface);
-    border-color: var(--g-blue);
-    color: var(--g-blue);
+    border-color: var(--accent);
+    color: var(--accent);
     transform: translateY(-1px);
 }
 
-.btn--green {
-    background-color: var(--g-green);
-    color: var(--text-inverse);
-    box-shadow: 0 2px 6px rgba(52, 168, 83, 0.28);
-}
-
-.btn--green:hover {
-    background-color: var(--g-green-dark);
-    transform: translateY(-1px);
-}
-
-/* 4. Badges & Chips */
 .chip {
     display: inline-flex;
     align-items: center;
@@ -187,17 +168,16 @@
     border: 1px solid var(--border-subtle);
 }
 
-.chip--blue { background-color: var(--g-blue-soft); color: var(--g-blue); border-color: transparent; }
-.chip--red { background-color: var(--g-red-soft); color: var(--g-red); border-color: transparent; }
-.chip--yellow { background-color: var(--g-yellow-soft); color: var(--g-yellow); border-color: transparent; }
-.chip--green { background-color: var(--g-green-soft); color: var(--g-green); border-color: transparent; }
+.chip--accent {
+    background-color: var(--accent-soft);
+    color: var(--accent);
+    border-color: transparent;
+}
 
-[data-theme="light"] .chip--blue { color: var(--g-blue-dark); }
-[data-theme="light"] .chip--red { color: var(--g-red-dark); }
-[data-theme="light"] .chip--yellow { color: var(--g-yellow-dark); }
-[data-theme="light"] .chip--green { color: var(--g-green-dark); }
+[data-theme="light"] .chip--accent {
+    color: var(--accent-dark);
+}
 
-/* 5. Standard Card */
 .card {
     background-color: var(--bg-card);
     border: 1px solid var(--border-subtle);
@@ -209,11 +189,10 @@
 
 .card:hover {
     transform: translateY(-4px);
-    box-shadow: var(--shadow-hover);
+    box-shadow: var(--shadow-md);
     border-color: var(--border-strong);
 }
 
-/* 6. Hero Profile Card */
 .hero-card {
     padding: 28px;
     position: relative;
@@ -268,19 +247,11 @@
     color: var(--text-secondary);
 }
 
-/* 7. Skill Cards */
 .skill-card {
     padding: 26px;
     display: flex;
     flex-direction: column;
     gap: 16px;
-}
-
-.skill-card--blue,
-.skill-card--red,
-.skill-card--yellow,
-.skill-card--green {
-    border-top-color: var(--border-subtle);
 }
 
 .skill-card__head {
@@ -301,14 +272,6 @@
     background-color: var(--bg-surface-alt);
     color: var(--text-primary);
     border: 1px solid var(--border-subtle);
-}
-
-.skill-card__icon--blue,
-.skill-card__icon--red,
-.skill-card__icon--yellow,
-.skill-card__icon--green {
-    background-color: var(--bg-surface-alt);
-    color: var(--text-primary);
 }
 
 .skill-card__title {
@@ -346,17 +309,10 @@
     height: 100%;
     width: 0%;
     border-radius: var(--radius-pill);
+    background-color: var(--accent);
     transition: width 900ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.skill-meter__fill--blue,
-.skill-meter__fill--red,
-.skill-meter__fill--yellow,
-.skill-meter__fill--green {
-    background-color: var(--g-blue);
-}
-
-/* 8. Project Filters & Cards */
 .filter-tabs {
     display: flex;
     justify-content: center;
@@ -383,10 +339,10 @@
 }
 
 .filter-tab.is-active {
-    background-color: var(--g-blue);
+    background-color: var(--accent);
     color: var(--text-inverse);
-    border-color: var(--g-blue);
-    box-shadow: 0 2px 8px rgba(66, 133, 244, 0.28);
+    border-color: var(--accent);
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.28);
 }
 
 .project-card {
@@ -439,7 +395,7 @@
     width: 56px;
     height: 56px;
     border-radius: 50%;
-    background-color: var(--g-blue);
+    background-color: var(--accent);
     color: #FFFFFF;
     display: flex;
     align-items: center;
@@ -447,40 +403,6 @@
     font-size: 1.25rem;
     padding-left: 3px;
     box-shadow: var(--shadow-md);
-}
-
-.project-card__banner {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    color: var(--text-inverse);
-    font-family: var(--font-heading);
-    font-weight: 700;
-}
-
-.project-card__banner i {
-    font-size: 2.75rem;
-}
-
-.project-card__banner--blue,
-.project-card__banner--red,
-.project-card__banner--green,
-.project-card__banner--yellow {
-    background-color: #181A1F;
-    color: #ECEFF4;
-    border-bottom: 1px solid var(--border-subtle);
-}
-
-[data-theme="light"] .project-card__banner--blue,
-[data-theme="light"] .project-card__banner--red,
-[data-theme="light"] .project-card__banner--green,
-[data-theme="light"] .project-card__banner--yellow {
-    background-color: #1F2937;
-    color: #FFFFFF;
 }
 
 .project-card__badge {
@@ -529,7 +451,6 @@
     border-top: 1px solid var(--border-subtle);
 }
 
-/* Flagship Featured Project Showcase */
 .flagship-project {
     padding: 28px;
     margin-bottom: 32px;
@@ -578,7 +499,6 @@
     }
 }
 
-/* 9. Timeline */
 .timeline {
     position: relative;
     max-width: 820px;
@@ -619,7 +539,7 @@
 }
 
 .timeline__item:first-child .timeline__dot {
-    border-color: var(--g-blue);
+    border-color: var(--accent);
 }
 
 .timeline__card {
@@ -659,11 +579,10 @@
     content: '•';
     position: absolute;
     left: 0;
-    color: var(--g-blue);
+    color: var(--accent);
     font-weight: 700;
 }
 
-/* 10. Awards & Contact Cards */
 .award-card {
     padding: 24px;
     display: flex;
@@ -680,6 +599,9 @@
     justify-content: center;
     font-size: 1.25rem;
     flex-shrink: 0;
+    background-color: var(--bg-surface-alt);
+    color: var(--text-primary);
+    border: 1px solid var(--border-subtle);
 }
 
 .channel-card {
@@ -698,6 +620,9 @@
     justify-content: center;
     font-size: 1.25rem;
     flex-shrink: 0;
+    background-color: var(--bg-surface-alt);
+    color: var(--text-primary);
+    border: 1px solid var(--border-subtle);
 }
 
 .channel-card__label {
@@ -714,7 +639,6 @@
     word-break: break-word;
 }
 
-/* 11. Footer */
 .footer {
     border-top: 1px solid var(--border-subtle);
     padding-block: 32px;

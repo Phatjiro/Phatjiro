@@ -6,30 +6,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nguyen Van Phat | Unity &amp; Full Stack Developer</title>
     <meta name="description"
-        content="Portfolio of Nguyen Van Phat (Phatjiro) — Full Stack Developer &amp; Unity Game Developer specializing in Next.js, Node.js, Babylon.js, Unity (C#), and AI-assisted engineering.">
+        content="Portfolio of Nguyen Van Phat (Phatjiro) — Unity &amp; Full Stack Developer specializing in C#, multiplayer games, Babylon.js, Phaser 3, and Node.js.">
     <meta name="keywords"
-        content="Nguyen Van Phat, Phatjiro, Full Stack Developer, Unity Developer, Babylon.js, Next.js, Node.js, Portfolio">
+        content="Nguyen Van Phat, Phatjiro, Unity Developer, Full Stack Developer, Babylon.js, Phaser 3, Next.js, Node.js, Portfolio">
     <meta name="author" content="Nguyen Van Phat">
 
-    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
         rel="stylesheet">
-
-    <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Modular Stylesheet -->
     <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
-    <!-- 4-Color Scroll Progress Bar -->
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Navigation Bar -->
     <header class="navbar" id="navbar">
         <div class="container navbar__inner">
             <a href="#hero" class="brand" aria-label="Phatjiro Home">
@@ -54,7 +47,7 @@
             <div class="navbar__actions">
                 <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode"
                     title="Toggle Light/Dark theme">
-                    <i class="fa-solid fa-moon" id="theme-icon"></i>
+                    <i class="fa-solid fa-sun" id="theme-icon"></i>
                 </button>
 
                 <a href="cv.html" class="btn btn--primary btn--sm navbar__cv-btn">
@@ -71,18 +64,15 @@
     </header>
 
     <main>
-        <!-- Hero Section -->
         <section id="hero" class="hero">
             <div class="container hero__grid">
                 <div class="hero__content">
-                    <span class="chip chip--blue hero__badge">
+                    <span class="chip chip--accent hero__badge">
                         <i class="fa-brands fa-unity"></i>
                         Unity Game Developer &bull; C# / Multiplayer / Full Stack
                     </span>
 
-                    <h1 class="hero__title">
-                        Hi, I'm <span class="hero__highlight">Nguyen Van Phat</span>
-                    </h1>
+                    <h1 class="hero__title">Hi, I'm Nguyen Van Phat</h1>
 
                     <p class="hero__subtitle">
                         <span id="typewriter" class="hero__typewriter">Unity Game Developer</span>
@@ -110,7 +100,6 @@
                     </div>
                 </div>
 
-                <!-- Developer Summary Card -->
                 <aside class="card hero-card" aria-label="Quick Developer Summary">
                     <div class="hero-card__header">
                         <img src="avatar.webp" alt="Nguyen Van Phat" class="hero-card__avatar">
@@ -126,11 +115,11 @@
                             <div class="stat-box__label">Unity &amp; Full Stack Dev</div>
                         </div>
                         <div class="stat-box">
-                            <div class="stat-box__value" style="color: var(--g-blue);">400+ Players</div>
+                            <div class="stat-box__value text-accent">400+ Players</div>
                             <div class="stat-box__label">PokiEgo Live &amp; 100+ Discord</div>
                         </div>
                         <div class="stat-box">
-                            <div class="stat-box__value" style="color: var(--g-blue);">900+</div>
+                            <div class="stat-box__value text-accent">900+</div>
                             <div class="stat-box__label">YouTube Subscribers</div>
                         </div>
                         <div class="stat-box">
@@ -149,16 +138,15 @@
             </div>
         </section>
 
-        <!-- About & Education Section -->
         <section id="about" class="section section--surface reveal">
             <div class="container">
                 <div class="section__header">
-                    <span class="section__eyebrow section__eyebrow--blue">01. About Me</span>
+                    <span class="section__eyebrow">01. About Me</span>
                     <h2 class="section__title">Objective &amp; Background</h2>
                     <p class="section__subtitle">
                         Combining strong software engineering fundamentals with AI-assisted development and 3D interactive systems.
                     </p>
-                    <div class="section__bar section__bar--blue" aria-hidden="true"></div>
+                    <div class="section__bar" aria-hidden="true"></div>
                 </div>
 
                 <div class="about__grid">
@@ -185,7 +173,7 @@
 
                     <div class="about__facts">
                         <div class="card fact-item">
-                            <div class="fact-item__icon skill-card__icon--blue">
+                            <div class="fact-item__icon">
                                 <i class="fa-solid fa-graduation-cap"></i>
                             </div>
                             <div>
@@ -195,7 +183,7 @@
                         </div>
 
                         <div class="card fact-item">
-                            <div class="fact-item__icon skill-card__icon--red">
+                            <div class="fact-item__icon">
                                 <i class="fa-solid fa-location-dot"></i>
                             </div>
                             <div>
@@ -205,7 +193,7 @@
                         </div>
 
                         <div class="card fact-item">
-                            <div class="fact-item__icon skill-card__icon--yellow">
+                            <div class="fact-item__icon">
                                 <i class="fa-brands fa-youtube"></i>
                             </div>
                             <div>
@@ -215,7 +203,7 @@
                         </div>
 
                         <div class="card fact-item">
-                            <div class="fact-item__icon skill-card__icon--green">
+                            <div class="fact-item__icon">
                                 <i class="fa-solid fa-heart"></i>
                             </div>
                             <div>
@@ -228,29 +216,27 @@
             </div>
         </section>
 
-        <!-- Skills Section -->
         <section id="skills" class="section reveal">
             <div class="container">
                 <div class="section__header">
-                    <span class="section__eyebrow section__eyebrow--red">02. Technical Expertise</span>
+                    <span class="section__eyebrow">02. Technical Expertise</span>
                     <h2 class="section__title">Skills &amp; Tech Stack</h2>
                     <p class="section__subtitle">
                         Full-stack web, 3D graphics, game engineering, and AI-powered developer tooling.
                     </p>
-                    <div class="section__bar section__bar--red" aria-hidden="true"></div>
+                    <div class="section__bar" aria-hidden="true"></div>
                 </div>
 
                 <div class="skills__grid">
-                    <!-- 1. Unity & Game Architecture -->
-                    <article class="card skill-card skill-card--blue">
+                    <article class="card skill-card">
                         <div class="skill-card__head">
-                            <div class="skill-card__icon skill-card__icon--blue">
+                            <div class="skill-card__icon">
                                 <i class="fa-brands fa-unity"></i>
                             </div>
                             <h3 class="skill-card__title">Unity &amp; Game Engineering</h3>
                         </div>
                         <div class="skill-card__tags">
-                            <span class="chip chip--blue">Unity 2D/3D</span>
+                            <span class="chip">Unity 2D/3D</span>
                             <span class="chip">C#</span>
                             <span class="chip">Photon Fusion / Mirror</span>
                             <span class="chip">Editor Extensions</span>
@@ -262,21 +248,20 @@
                                 <span>92%</span>
                             </div>
                             <div class="skill-meter__track">
-                                <div class="skill-meter__fill skill-meter__fill--blue" data-width="92%"></div>
+                                <div class="skill-meter__fill" data-width="92%"></div>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 2. Languages -->
-                    <article class="card skill-card skill-card--yellow">
+                    <article class="card skill-card">
                         <div class="skill-card__head">
-                            <div class="skill-card__icon skill-card__icon--yellow">
+                            <div class="skill-card__icon">
                                 <i class="fa-solid fa-code"></i>
                             </div>
                             <h3 class="skill-card__title">Languages</h3>
                         </div>
                         <div class="skill-card__tags">
-                            <span class="chip chip--yellow">C#</span>
+                            <span class="chip">C#</span>
                             <span class="chip">TypeScript</span>
                             <span class="chip">C++</span>
                             <span class="chip">Java</span>
@@ -288,21 +273,20 @@
                                 <span>88%</span>
                             </div>
                             <div class="skill-meter__track">
-                                <div class="skill-meter__fill skill-meter__fill--yellow" data-width="88%"></div>
+                                <div class="skill-meter__fill" data-width="88%"></div>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 3. 3D & Web Game Engines -->
-                    <article class="card skill-card skill-card--green">
+                    <article class="card skill-card">
                         <div class="skill-card__head">
-                            <div class="skill-card__icon skill-card__icon--green">
+                            <div class="skill-card__icon">
                                 <i class="fa-solid fa-cubes"></i>
                             </div>
                             <h3 class="skill-card__title">3D &amp; Web Engines</h3>
                         </div>
                         <div class="skill-card__tags">
-                            <span class="chip chip--green">Phaser 3</span>
+                            <span class="chip">Phaser 3</span>
                             <span class="chip">Babylon.js</span>
                             <span class="chip">Three.js</span>
                             <span class="chip">AR/VR (Quest 3)</span>
@@ -313,21 +297,20 @@
                                 <span>86%</span>
                             </div>
                             <div class="skill-meter__track">
-                                <div class="skill-meter__fill skill-meter__fill--green" data-width="86%"></div>
+                                <div class="skill-meter__fill" data-width="86%"></div>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 4. Web & Real-Time -->
-                    <article class="card skill-card skill-card--red">
+                    <article class="card skill-card">
                         <div class="skill-card__head">
-                            <div class="skill-card__icon skill-card__icon--red">
+                            <div class="skill-card__icon">
                                 <i class="fa-solid fa-globe"></i>
                             </div>
                             <h3 class="skill-card__title">Web &amp; Real-Time</h3>
                         </div>
                         <div class="skill-card__tags">
-                            <span class="chip chip--red">React / Next.js</span>
+                            <span class="chip">React / Next.js</span>
                             <span class="chip">Node.js / Express</span>
                             <span class="chip">Socket.IO</span>
                             <span class="chip">WebSocket</span>
@@ -338,21 +321,20 @@
                                 <span>85%</span>
                             </div>
                             <div class="skill-meter__track">
-                                <div class="skill-meter__fill skill-meter__fill--red" data-width="85%"></div>
+                                <div class="skill-meter__fill" data-width="85%"></div>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 5. AI Dev Tools -->
-                    <article class="card skill-card skill-card--blue">
+                    <article class="card skill-card">
                         <div class="skill-card__head">
-                            <div class="skill-card__icon skill-card__icon--blue">
+                            <div class="skill-card__icon">
                                 <i class="fa-solid fa-wand-magic-sparkles"></i>
                             </div>
                             <h3 class="skill-card__title">AI Dev Tools</h3>
                         </div>
                         <div class="skill-card__tags">
-                            <span class="chip chip--blue">Claude Code</span>
+                            <span class="chip">Claude Code</span>
                             <span class="chip">Gemini</span>
                             <span class="chip">Cursor</span>
                             <span class="chip">ChatGPT</span>
@@ -364,21 +346,20 @@
                                 <span>90%</span>
                             </div>
                             <div class="skill-meter__track">
-                                <div class="skill-meter__fill skill-meter__fill--blue" data-width="90%"></div>
+                                <div class="skill-meter__fill" data-width="90%"></div>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 6. APIs, Databases & Cloud -->
-                    <article class="card skill-card skill-card--red">
+                    <article class="card skill-card">
                         <div class="skill-card__head">
-                            <div class="skill-card__icon skill-card__icon--red">
+                            <div class="skill-card__icon">
                                 <i class="fa-solid fa-server"></i>
                             </div>
                             <h3 class="skill-card__title">APIs, Data &amp; Cloud</h3>
                         </div>
                         <div class="skill-card__tags">
-                            <span class="chip chip--red">PostgreSQL / Redis</span>
+                            <span class="chip">PostgreSQL / Redis</span>
                             <span class="chip">MongoDB / REST</span>
                             <span class="chip">Docker / CI/CD</span>
                             <span class="chip">Cloudflare Workers / AWS</span>
@@ -389,7 +370,7 @@
                                 <span>82%</span>
                             </div>
                             <div class="skill-meter__track">
-                                <div class="skill-meter__fill skill-meter__fill--red" data-width="82%"></div>
+                                <div class="skill-meter__fill" data-width="82%"></div>
                             </div>
                         </div>
                     </article>
@@ -397,92 +378,83 @@
             </div>
         </section>
 
-        <!-- Experience & Timeline Section -->
         <section id="experience" class="section section--surface reveal">
             <div class="container">
                 <div class="section__header">
-                    <span class="section__eyebrow section__eyebrow--yellow">03. Career Journey</span>
+                    <span class="section__eyebrow">03. Career Journey</span>
                     <h2 class="section__title">Work Experience &amp; Education</h2>
                     <p class="section__subtitle">
                         Roles across 3D web platforms, mobile game studios, and technical instruction.
                     </p>
-                    <div class="section__bar section__bar--yellow" aria-hidden="true"></div>
+                    <div class="section__bar" aria-hidden="true"></div>
                 </div>
 
                 <div class="timeline">
-                    <!-- 1. Blue Dragon Communications -->
                     <article class="timeline__item">
                         <span class="timeline__dot" aria-hidden="true"></span>
                         <div class="card timeline__card">
                             <div class="timeline__meta">
                                 <h3>Babylon.js Developer</h3>
-                                <span class="chip chip--blue">04/2026 – 07/2026</span>
+                                <span class="chip chip--accent">04/2026 – 07/2026</span>
                             </div>
                             <div class="timeline__org">BLUE DRAGON COMMUNICATIONS</div>
                             <ul class="timeline__list">
-                                <li>Delivered immersive 3D social experiences by enabling users to create, customize, and interact within virtual rooms (<strong>MyRoom</strong>).</li>
-                                <li>Enhanced platform scalability and user engagement through interactive Babylon.js environments, full-stack development (Java, Node.js, Next.js), and real-time social features.</li>
+                                <li>Built interactive 3D virtual rooms in the browser using <strong>Babylon.js</strong>, allowing users to customize spaces and interact in real time (<strong>MyRoom</strong>).</li>
+                                <li>Connected 3D room features with <strong>Next.js</strong> frontend views and <strong>Node.js / Java</strong> backend APIs.</li>
                             </ul>
                         </div>
                     </article>
 
-                    <!-- 2. Visiov Studio (Full-time) -->
                     <article class="timeline__item">
                         <span class="timeline__dot" aria-hidden="true"></span>
                         <div class="card timeline__card">
                             <div class="timeline__meta">
                                 <h3>Unity Developer</h3>
-                                <span class="chip chip--red">09/2025 – 04/2026</span>
+                                <span class="chip">09/2025 – 04/2026</span>
                             </div>
                             <div class="timeline__org">Visiov Studio</div>
                             <ul class="timeline__list">
-                                <li>Improved code scalability and maintainability by building modular architectures for 2D and 3D Unity games.</li>
-                                <li>Delivered seamless multiplayer experiences using Photon PUN and Mirror for real-time synchronization and matchmaking.</li>
-                                <li>Enhanced game performance and monetization through memory optimization, stable frame rates, faster loading, and Google AdMob integration.</li>
-                                <li>Accelerated development workflows by creating custom Unity Editor tools and automating repetitive tasks for remote teams.</li>
+                                <li>Structured modular C# codebases for 2D/3D Unity games and implemented real-time multiplayer sync/matchmaking using Photon PUN and Mirror.</li>
+                                <li>Reduced memory usage and loading times, integrated Google AdMob, and built custom Unity Editor tools to speed up level setup.</li>
                             </ul>
                         </div>
                     </article>
 
-                    <!-- 3. VTC Academy -->
                     <article class="timeline__item">
                         <span class="timeline__dot" aria-hidden="true"></span>
                         <div class="card timeline__card">
                             <div class="timeline__meta">
                                 <h3>Unity Game Programming Teacher</h3>
-                                <span class="chip chip--yellow">02/2025 – 09/2025</span>
+                                <span class="chip">02/2025 – 09/2025</span>
                             </div>
                             <div class="timeline__org">VTC Academy</div>
                             <ul class="timeline__list">
-                                <li>Designed syllabuses for teaching Unity game development: 2D, 3D, and AR/VR (Quest 3).</li>
-                                <li>Taught multiplayer online game architecture using Photon PUN 2, Photon Fusion, and Mirror.</li>
-                                <li>Founded the YouTube channel <strong>Phát Lập Trình Game</strong> (900+ subscribers).</li>
+                                <li>Wrote syllabuses and taught 2D/3D Unity, AR/VR (Quest 3), and multiplayer networking (Photon PUN 2, Fusion, Mirror).</li>
+                                <li>Created YouTube channel <strong>Phát Lập Trình Game</strong> (900+ subscribers).</li>
                             </ul>
                         </div>
                     </article>
 
-                    <!-- 4. Visiov Studio (Freelancer) -->
                     <article class="timeline__item">
                         <span class="timeline__dot" aria-hidden="true"></span>
                         <div class="card timeline__card">
                             <div class="timeline__meta">
                                 <h3>Unity Developer (Freelancer)</h3>
-                                <span class="chip chip--green">02/2023 – 02/2025</span>
+                                <span class="chip">02/2023 – 02/2025</span>
                             </div>
                             <div class="timeline__org">Visiov Studio</div>
                             <ul class="timeline__list">
-                                <li>Developed core 2D/3D game mechanics, UI screens, and interactive behaviors on a task-by-task basis for various mobile projects.</li>
+                                <li>Implemented 2D/3D gameplay mechanics, UI screens, and interactive behaviors for mobile projects.</li>
                             </ul>
                         </div>
                     </article>
 
-                    <!-- 5. Education -->
                     <article class="timeline__item">
                         <span class="timeline__dot" aria-hidden="true"></span>
                         <div class="card timeline__card">
                             <div class="timeline__meta">
-                                <h3>Major: Software Engineer</h3>
-                                <span class="chip chip--blue">2019 – 2023</span>
+                                <h3>B.E. in Software Engineering</h3>
+                                <span class="chip">2019 – 2023</span>
                             </div>
                             <div class="timeline__org">Industrial University of Ho Chi Minh City (IUH)</div>
                             <ul class="timeline__list">
@@ -494,30 +466,27 @@
             </div>
         </section>
 
-        <!-- Featured Projects Section -->
         <section id="projects" class="section reveal">
             <div class="container">
                 <div class="section__header">
-                    <span class="section__eyebrow section__eyebrow--green">04. Portfolio</span>
+                    <span class="section__eyebrow">04. Portfolio</span>
                     <h2 class="section__title">Featured Projects</h2>
                     <p class="section__subtitle">
-                        Published mobile games, real-time 3D web platforms, and enterprise software solutions.
+                        Published mobile games, real-time 3D web platforms, and full-stack game systems.
                     </p>
-                    <div class="section__bar section__bar--green" aria-hidden="true"></div>
+                    <div class="section__bar" aria-hidden="true"></div>
                 </div>
 
-                <!-- Category Filters -->
                 <div class="filter-tabs" role="tablist" aria-label="Project Categories">
                     <button class="filter-tab is-active" data-filter="all" type="button">All Projects</button>
                     <button class="filter-tab" data-filter="web" type="button">Web &amp; 3D</button>
                     <button class="filter-tab" data-filter="unity" type="button">Unity Games</button>
                 </div>
 
-                <!-- Flagship Key Project: PokiEgo -->
                 <article class="card flagship-project project-card" data-category="web">
                     <div class="flagship-project__header">
                         <div>
-                            <span class="chip chip--blue" style="margin-bottom: 10px;">
+                            <span class="chip chip--accent" style="margin-bottom: 10px;">
                                 Personal Project &bull; 400+ Players &bull; 100+ Discord
                             </span>
                             <h3 style="font-size: 1.5rem; margin-bottom: 6px;">PokiEgo – Thế Giới Thần Thú</h3>
@@ -572,7 +541,6 @@
                 </article>
 
                 <div class="projects__grid">
-                    <!-- 1. MyRoom -->
                     <article class="card project-card" data-category="web">
                         <div class="project-card__media">
                             <img src="assets/myroom.webp" alt="MyRoom 3D Virtual Social Platform" loading="lazy">
@@ -581,11 +549,11 @@
                         <div class="project-card__body">
                             <h3 class="project-card__title">MyRoom</h3>
                             <p class="project-card__desc">
-                                Interactive 3D social web platform enabling users to create, customize, and interact inside
-                                virtual rooms in real time.
+                                Virtual social platform enabling users to create, customize, and interact inside
+                                3D virtual rooms built with Babylon.js and full-stack backend services.
                             </p>
                             <div class="project-card__tech">
-                                <span class="chip chip--blue">Babylon.js</span>
+                                <span class="chip">Babylon.js</span>
                                 <span class="chip">Next.js</span>
                                 <span class="chip">Node.js</span>
                                 <span class="chip">Java</span>
@@ -598,7 +566,6 @@
                         </div>
                     </article>
 
-                    <!-- 2. Uncover Lies -->
                     <article class="card project-card" data-category="unity">
                         <div class="project-card__media">
                             <img src="assets/uncover-lies.webp" alt="Uncover Lies – Ai Là Gián Điệp Screenshots" loading="lazy">
@@ -611,7 +578,7 @@
                                 management, in-app purchases, and localization.
                             </p>
                             <div class="project-card__tech">
-                                <span class="chip chip--red">Unity (C#)</span>
+                                <span class="chip">Unity (C#)</span>
                                 <span class="chip">Photon Fusion</span>
                                 <span class="chip">Figma</span>
                                 <span class="chip">Photoshop</span>
@@ -629,7 +596,6 @@
                         </div>
                     </article>
 
-                    <!-- 3. Sherlock Holmes -->
                     <article class="card project-card" data-category="unity">
                         <div class="project-card__media">
                             <iframe src="https://www.youtube.com/embed/GYeIEJVtVZI" title="Sherlock Holmes Demo"
@@ -641,11 +607,11 @@
                         <div class="project-card__body">
                             <h3 class="project-card__title">Sherlock Holmes – Hidden Objects</h3>
                             <p class="project-card__desc">
-                                Story-driven hidden object game with branching dialogues, audiovisual feedback, and custom
-                                Unity Editor tools for rapid level production.
+                                Hidden object game with branching dialogue scripts and custom Unity Editor tools
+                                for object placement and level setup.
                             </p>
                             <div class="project-card__tech">
-                                <span class="chip chip--yellow">Unity (C#)</span>
+                                <span class="chip">Unity (C#)</span>
                                 <span class="chip">Editor Extensions</span>
                                 <span class="chip">Figma</span>
                                 <span class="chip">AI Assets</span>
@@ -663,7 +629,6 @@
                         </div>
                     </article>
 
-                    <!-- 4. Color Block Jam -->
                     <article class="card project-card" data-category="unity">
                         <div class="project-card__media">
                             <img src="assets/color-block-jam.webp" alt="Color Block Jam: Dragon Quest Screenshots" loading="lazy">
@@ -672,11 +637,11 @@
                         <div class="project-card__body">
                             <h3 class="project-card__title">Color Block Jam: Dragon Quest</h3>
                             <p class="project-card__desc">
-                                Strategic block-matching puzzle game with progressive levels, smooth UI transitions, and
+                                Block-matching puzzle game with progressive levels, smooth UI transitions, and
                                 mobile-optimized rendering.
                             </p>
                             <div class="project-card__tech">
-                                <span class="chip chip--yellow">Unity (C#)</span>
+                                <span class="chip">Unity (C#)</span>
                                 <span class="chip">UI Optimization</span>
                                 <span class="chip">Mobile</span>
                             </div>
@@ -689,7 +654,6 @@
                         </div>
                     </article>
 
-                    <!-- 5. Evergreen Garden -->
                     <article class="card project-card" data-category="unity">
                         <div class="project-card__media">
                             <iframe src="https://www.youtube.com/embed/kV_mHByXnhg?start=50" title="Evergreen Garden Demo"
@@ -701,59 +665,57 @@
                         <div class="project-card__body">
                             <h3 class="project-card__title">Evergreen Garden</h3>
                             <p class="project-card__desc">
-                                Relaxing gardening simulation featuring custom plant growth algorithms, interactive care
+                                Gardening simulation featuring plant growth cycle logic, interactive care
                                 mechanics, and optimized resource rendering.
                             </p>
                             <div class="project-card__tech">
-                                <span class="chip chip--green">Unity (C#)</span>
+                                <span class="chip">Unity (C#)</span>
                                 <span class="chip">Growth Algorithms</span>
                                 <span class="chip">Optimization</span>
                             </div>
                         </div>
                     </article>
-
                 </div>
             </div>
         </section>
 
-        <!-- Honors & Awards Section -->
         <section id="awards" class="section section--surface reveal">
             <div class="container">
                 <div class="section__header">
-                    <span class="section__eyebrow section__eyebrow--blue">05. Recognition</span>
+                    <span class="section__eyebrow">05. Recognition</span>
                     <h2 class="section__title">Honors &amp; Awards</h2>
-                    <div class="section__bar section__bar--blue" aria-hidden="true"></div>
+                    <div class="section__bar" aria-hidden="true"></div>
                 </div>
 
                 <div class="awards__grid">
                     <article class="card award-card">
-                        <div class="award-card__icon skill-card__icon--blue">
+                        <div class="award-card__icon">
                             <i class="fa-solid fa-trophy"></i>
                         </div>
                         <div>
-                            <span class="chip chip--blue" style="margin-bottom: 8px;">2022 – 2023</span>
+                            <span class="chip" style="margin-bottom: 8px;">2022 – 2023</span>
                             <h3 style="font-size: 1.05rem; margin-bottom: 4px;">Outstanding Graduation Project</h3>
                             <p style="font-size: 0.9rem;">Industrial University of Ho Chi Minh City</p>
                         </div>
                     </article>
 
                     <article class="card award-card">
-                        <div class="award-card__icon skill-card__icon--yellow">
+                        <div class="award-card__icon">
                             <i class="fa-solid fa-flask"></i>
                         </div>
                         <div>
-                            <span class="chip chip--yellow" style="margin-bottom: 8px;">2018 – 2019</span>
+                            <span class="chip" style="margin-bottom: 8px;">2018 – 2019</span>
                             <h3 style="font-size: 1.05rem; margin-bottom: 4px;">Encouragement Prize</h3>
                             <p style="font-size: 0.9rem;">Scientific Research Competition</p>
                         </div>
                     </article>
 
                     <article class="card award-card">
-                        <div class="award-card__icon skill-card__icon--green">
+                        <div class="award-card__icon">
                             <i class="fa-solid fa-medal"></i>
                         </div>
                         <div>
-                            <span class="chip chip--green" style="margin-bottom: 8px;">2017 – 2018</span>
+                            <span class="chip" style="margin-bottom: 8px;">2017 – 2018</span>
                             <h3 style="font-size: 1.05rem; margin-bottom: 4px;">Bronze Medal</h3>
                             <p style="font-size: 0.9rem;">STEM Physics Competition</p>
                         </div>
@@ -762,21 +724,20 @@
             </div>
         </section>
 
-        <!-- Contact Section -->
         <section id="contact" class="section reveal">
             <div class="container">
                 <div class="section__header">
-                    <span class="section__eyebrow section__eyebrow--red">06. Collaboration</span>
+                    <span class="section__eyebrow">06. Collaboration</span>
                     <h2 class="section__title">Let's Connect</h2>
                     <p class="section__subtitle">
-                        Open to Full Stack Developer roles, 3D Web / Unity engineering challenges, and freelance collaborations.
+                        Open to Unity Developer, 3D Web, and Full Stack Developer roles.
                     </p>
-                    <div class="section__bar section__bar--red" aria-hidden="true"></div>
+                    <div class="section__bar" aria-hidden="true"></div>
                 </div>
 
                 <div class="contact__grid">
                     <a href="mailto:nguyenvanphat911@gmail.com" class="card channel-card">
-                        <div class="channel-card__icon skill-card__icon--blue">
+                        <div class="channel-card__icon">
                             <i class="fa-solid fa-envelope"></i>
                         </div>
                         <div>
@@ -786,7 +747,7 @@
                     </a>
 
                     <a href="tel:0938649707" class="card channel-card">
-                        <div class="channel-card__icon skill-card__icon--green">
+                        <div class="channel-card__icon">
                             <i class="fa-solid fa-phone"></i>
                         </div>
                         <div>
@@ -796,7 +757,7 @@
                     </a>
 
                     <a href="https://github.com/Phatjiro" target="_blank" rel="noopener" class="card channel-card">
-                        <div class="channel-card__icon skill-card__icon--yellow">
+                        <div class="channel-card__icon">
                             <i class="fa-brands fa-github"></i>
                         </div>
                         <div>
@@ -807,7 +768,7 @@
 
                     <a href="https://www.youtube.com/@phatlaptrinhgame" target="_blank" rel="noopener"
                         class="card channel-card">
-                        <div class="channel-card__icon skill-card__icon--red">
+                        <div class="channel-card__icon">
                             <i class="fa-brands fa-youtube"></i>
                         </div>
                         <div>
@@ -820,12 +781,11 @@
         </section>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container footer__inner">
-            <p>&copy; 2026 <strong>Nguyen Van Phat (Phatjiro)</strong>. Built with clean HTML, CSS &amp; JS.</p>
+            <p>&copy; 2026 <strong>Nguyen Van Phat (Phatjiro)</strong>.</p>
             <div style="display: flex; gap: 16px;">
-                <a href="cv.html" style="color: var(--g-blue); font-weight: 600;">Interactive CV</a>
+                <a href="cv.html" class="text-accent" style="font-weight: 600;">Interactive CV</a>
                 <a href="CV_NguyenVanPhat_Fullstack_New.pdf" target="_blank" style="color: var(--text-secondary);">Download PDF</a>
             </div>
         </div>

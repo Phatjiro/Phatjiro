@@ -1,10 +1,7 @@
-/* ==========================================================================
-   PRINT-READY A4 CV STYLESHEET (Polished 2-Column Layout, Unified Accent)
-   ========================================================================== */
 :root {
-    --g-blue: #2563EB;
-    --g-blue-dark: #1D4ED8;
-    --g-blue-soft: rgba(37, 99, 235, 0.10);
+    --accent: #2563EB;
+    --accent-dark: #1D4ED8;
+    --accent-soft: rgba(37, 99, 235, 0.10);
     --cv-text: #202124;
     --cv-muted: #5F6368;
     --cv-border: #E8EAED;
@@ -36,7 +33,7 @@ h1, h2, h3, h4 {
 }
 
 a {
-    color: var(--g-blue-dark);
+    color: var(--accent-dark);
     text-decoration: none;
 }
 
@@ -44,7 +41,6 @@ a:hover {
     text-decoration: underline;
 }
 
-/* Top Toolbar (Hidden when printing) */
 .cv-toolbar {
     max-width: 210mm;
     margin: 0 auto 20px;
@@ -78,17 +74,16 @@ a:hover {
 }
 
 .cv-btn--primary {
-    background: var(--g-blue);
-    border-color: var(--g-blue);
+    background: var(--accent);
+    border-color: var(--accent);
     color: #FFFFFF;
-    box-shadow: 0 2px 6px rgba(66, 133, 244, 0.28);
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.28);
 }
 
 .cv-btn--primary:hover {
-    background: var(--g-blue-dark);
+    background: var(--accent-dark);
 }
 
-/* A4 Sheet (No top colored header line) */
 .cv-sheet {
     max-width: 210mm;
     min-height: 297mm;
@@ -101,10 +96,9 @@ a:hover {
     grid-template-columns: 34% 66%;
 }
 
-/* Left Sidebar */
 .cv-sidebar {
     background-color: var(--cv-surface);
-    padding: 16px 16px;
+    padding: 16px;
     border-right: 1px solid var(--cv-border);
     display: flex;
     flex-direction: column;
@@ -123,7 +117,7 @@ a:hover {
     border-radius: 50%;
     object-fit: cover;
     object-position: center top;
-    border: 2.5px solid var(--g-blue);
+    border: 2.5px solid var(--accent);
     margin: 0 auto 6px;
     display: block;
 }
@@ -164,7 +158,7 @@ a:hover {
 .cv-contact__item i {
     width: 15px;
     text-align: center;
-    color: var(--g-blue);
+    color: var(--accent);
     flex-shrink: 0;
 }
 
@@ -174,7 +168,6 @@ a:hover {
     line-height: 1.5;
 }
 
-/* Right Main Column */
 .cv-main {
     padding: 16px 22px;
     display: flex;
@@ -182,7 +175,6 @@ a:hover {
     gap: 10px;
 }
 
-/* Unified Black Section Headings */
 .cv-section-title {
     font-size: 0.8rem;
     font-weight: 800;
@@ -207,7 +199,6 @@ a:hover {
     color: var(--cv-text);
 }
 
-/* Sidebar Skills (Single-Color HUD Bars) */
 .cv-skill-group {
     margin-bottom: 7px;
 }
@@ -241,10 +232,9 @@ a:hover {
     display: block;
     height: 100%;
     border-radius: 99px;
-    background-color: var(--g-blue);
+    background-color: var(--accent);
 }
 
-/* Education & Lists */
 .cv-edu-item__head {
     display: flex;
     justify-content: space-between;
@@ -255,11 +245,6 @@ a:hover {
 .cv-edu-item__major {
     font-size: 0.9rem;
     font-weight: 700;
-}
-
-.cv-edu-item__school {
-    font-size: 0.82rem;
-    color: var(--cv-muted);
 }
 
 .cv-edu-item__meta {
@@ -282,35 +267,6 @@ a:hover {
     color: var(--cv-text);
 }
 
-/* Key Metrics Strip for Flagship Project */
-.cv-metrics {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 8px;
-    margin: 8px 0 10px;
-}
-
-.cv-metric {
-    padding: 7px 10px;
-    background-color: var(--cv-surface);
-    border: 1px solid var(--cv-border);
-    border-radius: 8px;
-}
-
-.cv-metric__val {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 0.96rem;
-    font-weight: 800;
-    color: var(--g-blue-dark);
-    line-height: 1.15;
-}
-
-.cv-metric__label {
-    font-size: 0.7rem;
-    color: var(--cv-muted);
-}
-
-/* Main Experience & Projects */
 .cv-entry {
     margin-bottom: 7px;
 }
@@ -335,8 +291,8 @@ a:hover {
 .cv-entry__date {
     font-size: 0.71rem;
     font-weight: 600;
-    color: var(--g-blue-dark);
-    background: var(--g-blue-soft);
+    color: var(--accent-dark);
+    background: var(--accent-soft);
     padding: 1px 8px;
     border-radius: 9999px;
 }
@@ -380,9 +336,6 @@ a:hover {
     color: var(--cv-text);
 }
 
-/* ==========================================================================
-   RESPONSIVE & PRINT RULES
-   ========================================================================== */
 @media (max-width: 768px) {
     .cv-sheet {
         grid-template-columns: 1fr;
@@ -395,10 +348,6 @@ a:hover {
 
     .cv-main {
         padding: 22px 20px;
-    }
-
-    .cv-metrics {
-        grid-template-columns: repeat(2, 1fr);
     }
 }
 

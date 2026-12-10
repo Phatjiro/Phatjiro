@@ -1,6 +1,3 @@
-/* ==========================================================================
-   BASE RESET & TYPOGRAPHY
-   ========================================================================== */
 *,
 *::before,
 *::after {
@@ -61,13 +58,14 @@ button {
 }
 
 :focus-visible {
-    outline: 2px solid var(--g-blue);
+    outline: 2px solid var(--accent);
     outline-offset: 3px;
 }
 
-/* ==========================================================================
-   LAYOUT CONTAINERS & SECTION UTILITIES
-   ========================================================================== */
+.text-accent {
+    color: var(--accent);
+}
+
 .container {
     width: 100%;
     max-width: var(--container-max);
@@ -108,14 +106,6 @@ button {
     border: 1px solid var(--border-subtle);
 }
 
-.section__eyebrow--blue,
-.section__eyebrow--red,
-.section__eyebrow--yellow,
-.section__eyebrow--green {
-    color: var(--text-secondary);
-    background-color: var(--bg-surface-alt);
-}
-
 .section__title {
     font-size: clamp(1.85rem, 3.5vw, 2.5rem);
     margin-bottom: 12px;
@@ -126,7 +116,6 @@ button {
     color: var(--text-secondary);
 }
 
-/* Subtle Neutral Section Divider Bar */
 .section__bar {
     width: 44px;
     height: 3px;
@@ -135,14 +124,6 @@ button {
     background-color: var(--border-strong);
 }
 
-.section__bar--blue,
-.section__bar--red,
-.section__bar--yellow,
-.section__bar--green {
-    background-color: var(--border-strong);
-}
-
-/* Scroll Reveal Animation */
 .reveal {
     opacity: 0;
     transform: translateY(22px);
